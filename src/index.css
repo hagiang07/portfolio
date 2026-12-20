@@ -1,0 +1,382 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Brunello Cucinelli — A Journey of Wonder Palette */
+  --color-ivory: #FBF8F3;
+  --color-veil: #FEFDFD;
+  --color-beige: #ECE2D7;
+  --color-sandstone: #C2AD90;
+  --color-umber: #776250;
+  --color-gold: #D9BD8A;
+  --color-gold-deep: #A9864C;
+  --color-ink: #2B2520;
+  --color-body: #444444;
+  --color-muted: #6E6257;
+}
+
+:root {
+  --scene-bg: #FBF8F3;
+  --gradient-fill: linear-gradient(270deg, #ffffff -13.5%, #ece2d7 118.6%);
+  --gradient-fill-hover: linear-gradient(270deg, #ffffff -13.5%, #c2ad90 118.6%);
+  --halo-bg: radial-gradient(closest-side, rgba(236, 226, 215, 0.72), rgba(236, 226, 215, 0.42) 55%, rgba(236, 226, 215, 0));
+  --border-umber: rgba(119, 98, 80, 0.22);
+  --ease-wonder: cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--scene-bg);
+    color: var(--color-body);
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--scene-bg);
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Warm painted-paper canvas with subtle botanical/celestial watercolor wash */
+.bg-wonder-paper {
+  background-color: #FBF8F3;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 15% 8%, rgba(236, 226, 215, 0.65), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 88% 18%, rgba(217, 189, 138, 0.16), transparent 62%),
+    radial-gradient(ellipse 60% 45% at 50% 95%, rgba(236, 226, 215, 0.5), transparent 70%);
+}
+
+/* Subtle animated paper grain overlay (inspired by Journey of Wonder .grain) */
+.wonder-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.042;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 256px 256px;
+}
+
+/* Champagne radial halo behind editorial titles */
+.wonder-halo {
+  background: var(--halo-bg);
+}
+
+/* Luxury Brunello Cucinelli gradient pill button */
+.btn-wonder {
+  background: var(--gradient-fill);
+  border: 1px solid rgba(119, 98, 80, 0.25);
+  color: #2B2520;
+  transition: all 0.4s var(--ease-wonder);
+  box-shadow: 0 2px 14px rgba(119, 98, 80, 0.06);
+}
+
+.btn-wonder:hover {
+  background: var(--gradient-fill-hover);
+  border-color: rgba(119, 98, 80, 0.45);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(119, 98, 80, 0.14);
+}
+
+/* Sweeping 1px editorial underline */
+.link-wonder {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.link-wonder::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, #776250, #D9BD8A);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.4s var(--ease-wonder);
+}
+
+.link-wonder:hover::after {
+  transform: scaleX(1);
+}
+
+/* Diagonal 15deg champagne-gold shimmer sweep */
+@keyframes goldShimmer {
+  0% {
+    background-position: -220% 0;
+  }
+  100% {
+    background-position: 220% 0;
+  }
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(105deg, #776250 35%, #D9BD8A 50%, #776250 65%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 4.5s ease-in-out infinite;
+}
+
+/* Gentle floating starburst sparkle */
+@keyframes starPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12) rotate(15deg);
+  }
+}
+
+.star-twinkle {
+  animation: starPulse 4.2s ease-in-out infinite;
+}
+
+/* =========================================================
+   A JOURNEY OF WONDER — AMBIENT SCENE KEYFRAMES
+   (Train, Pine Trees, Floating Letter, Steam, Fairy Lights)
+   ========================================================= */
+@keyframes trainGlide {
+  0% {
+    transform: translateX(-560px);
+  }
+  100% {
+    transform: translateX(calc(100vw + 80px));
+  }
+}
+
+.wonder-train-glide {
+  animation: trainGlide 52s linear infinite;
+  will-change: transform;
+}
+
+@keyframes steamDrift {
+  0% {
+    opacity: 0.55;
+    transform: translate(0px, 0px) scale(0.7);
+  }
+  60% {
+    opacity: 0.25;
+    transform: translate(-18px, -16px) scale(1.25);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-34px, -28px) scale(1.6);
+  }
+}
+
+.wonder-steam-puff {
+  animation: steamDrift 3.6s ease-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes pineSway {
+  0%, 100% {
+    transform: rotate(-1.1deg);
+  }
+  50% {
+    transform: rotate(1.1deg);
+  }
+}
+
+.wonder-pine-sway {
+  animation: pineSway 7.5s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+
+.wonder-pine-sway-alt {
+  animation: pineSway 9.2s ease-in-out infinite reverse;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+
+@keyframes letterFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-1.5deg);
+  }
+}
+
+.wonder-letter-float {
+  animation: letterFloat 6.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes fairyGlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+.wonder-fairy-dot {
+  animation: fairyGlow 3.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Interactive envelope hover flap on original assignment card */
+.envelope-flap {
+  transform-origin: 50% 0%;
+  transition: transform 0.5s var(--ease-wonder);
+}
+
+.envelope-card:hover .envelope-flap {
+  transform: rotateX(165deg);
+}
+
+.envelope-letter {
+  transition: transform 0.5s var(--ease-wonder);
+}
+
+.envelope-card:hover .envelope-letter {
+  transform: translateY(-12px);
+}
+
+/* Spotlight warm gold-sandstone border glow on cards */
+.spotlight-card {
+  position: relative;
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: radial-gradient(
+    420px circle at var(--mouse-x, -200px) var(--mouse-y, -200px),
+    rgba(217, 189, 138, 0.75),
+    rgba(119, 98, 80, 0.25) 45%,
+    transparent 65%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+/* Notched vintage golden ticket accent */
+.ticket-notch {
+  position: relative;
+}
+
+.ticket-notch::before,
+.ticket-notch::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  background-color: #FBF8F3;
+  border: 1px solid rgba(119, 98, 80, 0.22);
+  border-radius: 9999px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.ticket-notch::before {
+  left: -7px;
+}
+
+.ticket-notch::after {
+  right: -7px;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print-only container hidden on screen */
+.print-full-portfolio {
+  display: none;
+}
+
+/* =========================================================
+   PRINT / PDF EXPORT MODE (VNU Archival Submission)
+   ========================================================= */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm 14mm;
+  }
+
+  html, body {
+    background: #FFFFFF !important;
+    color: #2B2520 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.5 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print,
+  .screen-only-app,
+  .custom-cursor-layer,
+  .preloader-layer,
+  .wonder-grain {
+    display: none !important;
+  }
+
+  .print-full-portfolio {
+    display: block !important;
+  }
+
+  .print-page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  .print-avoid-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  img {
+    max-width: 100% !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  a {
+    color: #776250 !important;
+    text-decoration: none !important;
+  }
+}
