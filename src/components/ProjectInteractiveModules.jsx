@@ -107,7 +107,7 @@ export function Project01Module({ project }) {
           <div className="flex items-center gap-2">
             <FolderOpen className="h-4 w-4 text-[#776250]" />
             <span className="font-mono text-xs font-semibold tracking-wider text-[#2B2520] uppercase">
-              Cây thư mục tương tác
+              Cấu trúc thư mục
             </span>
           </div>
           <span className="font-mono text-[11px] text-[#6E6257]">
@@ -124,7 +124,7 @@ export function Project01Module({ project }) {
       {/* Naming Convention Breakdown */}
       <div className="border border-[#E5DDD3] bg-white p-5 sm:p-6">
         <p className="font-mono text-[11px] font-semibold tracking-[0.16em] text-[#776250] uppercase">
-          Quy tắc đặt tên tệp chuẩn hóa
+          Quy tắc đặt tên tệp
         </p>
         <div className="mt-3 overflow-x-auto border border-[#2B2520] bg-[#2B2520] px-4 py-3 font-mono text-xs text-white sm:text-sm">
           {deepAnalysis.namingPattern}
@@ -342,7 +342,7 @@ export function Project02Module({ project }) {
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E5DDD3] pb-3">
             <div>
               <p className="font-mono text-[11px] font-semibold tracking-[0.16em] text-[#776250] uppercase">
-                Danh mục 10 tài liệu tham khảo chuẩn Harvard
+                Danh mục 10 tài liệu tham khảo chuẩn
               </p>
               <p className="mt-0.5 text-xs text-[#6E6257]">
                 Trích xuất từ Báo cáo tìm kiếm & thẩm định học thuật chuyên ngành Sư phạm Ngữ văn.
@@ -362,7 +362,7 @@ export function Project02Module({ project }) {
               ) : (
                 <>
                   <Copy className="h-3.5 w-3.5" />
-                  Copy danh mục Harvard
+                  Copy
                 </>
               )}
             </button>
@@ -800,7 +800,7 @@ export function Project04Module({ project }) {
       <div className="grid gap-4 lg:grid-cols-2">
         <div className="border border-[#E5DDD3] bg-[#2B2520] p-5 text-white">
           <p className="font-mono text-[10px] tracking-widest text-[#D9BD8A] uppercase">
-            Cấu trúc thư mục Google Drive phân quyền
+            Cấu trúc thư mục Google Drive
           </p>
           <pre className="mt-3 overflow-x-auto font-mono text-xs leading-6 text-[#E5E7EB]">
             {interactiveData.driveStructure.join('\n')}
@@ -897,7 +897,7 @@ export function Project05Module({ project, onOpenLightbox }) {
         <div className="overflow-hidden border-2 border-[#2B2520] bg-[#F7FAF5] lg:col-span-6">
           <div className="flex items-center justify-between border-b border-[#2B2520]/15 bg-[#15803D] px-5 py-3 text-white">
             <span className="font-mono text-[10px] font-semibold tracking-widest uppercase">
-              INFOGRAPHIC HOÀN THIỆN · NGÔ HÀ GIANG
+              INFOGRAPHIC · NGÔ HÀ GIANG
             </span>
             <span className="font-mono text-[10px] opacity-90">CANVA AI + DALL·E + CHATGPT</span>
           </div>

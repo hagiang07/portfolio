@@ -140,7 +140,7 @@ export default function IntroPage({ profile, projects, onStartJourney, onOpenPro
               <div className="mt-5 border-t border-[#776250]/15 pt-4">
                 <p className="flex items-center gap-1.5 font-mono text-[10px] font-medium tracking-[0.15em] text-[#776250] uppercase">
                   <Feather className="h-3.5 w-3.5 text-[#D9BD8A]" />
-                  Sở thích & Thế mạnh viết lách
+                  Sở thích & Thế mạnh
                 </p>
                 <div className="mt-2.5 flex flex-wrap gap-1.5">
                   {profile.interests.map((tag) => (
@@ -185,7 +185,7 @@ export default function IntroPage({ profile, projects, onStartJourney, onOpenPro
             <div className="mt-6 border-t border-[#776250]/15 pt-5">
               <div className="flex items-center justify-between">
                 <span className="font-mono text-[10.5px] font-medium tracking-[0.18em] text-[#776250] uppercase">
-                  III · Mục tiêu của Digital Portfolio
+                  III · Mục tiêu của Portfolio
                 </span>
                 <Compass className="h-4 w-4 text-[#C2AD90]" />
               </div>
@@ -214,7 +214,7 @@ export default function IntroPage({ profile, projects, onStartJourney, onOpenPro
               ✦ Lộ trình 06 chương bài tập
             </p>
             <h2 className="font-editorial mt-1 text-3xl font-medium tracking-tight text-[#2B2520] sm:text-4xl">
-              Bản đồ năng lực số từ Nền tảng đến Liêm chính AI
+              Bản đồ bài tập số
             </h2>
           </div>
           <button

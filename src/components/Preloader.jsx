@@ -56,7 +56,7 @@ export default function Preloader({ onComplete }) {
         >
           {/* Top whisper */}
           <p className="font-mono text-[10px] tracking-[0.26em] text-[#776250]/80 uppercase">
-            VNU · Digital Portfolio · 2026
+            VNU · Portfolio · 2026
           </p>
 
           {/* Center Unblurring Crest & Gold Shimmer Wordmark */}

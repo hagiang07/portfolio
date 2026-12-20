@@ -20,14 +20,14 @@ export const studentProfile = {
   semester: 'Học kỳ I · 2026–2027',
   email: 'ngohagiang07@gmail.com',
   avatarUrl: './evidence/assets/avatar.jpg',
-  tagline: 'Kết hợp chiều sâu ngôn từ sư phạm với tư duy công nghệ số và trí tuệ nhân tạo có trách nhiệm.',
+  tagline: 'Kết hợp chiều sâu ngôn ngữ sư phạm với tư duy công nghệ số và trí tuệ nhân tạo có trách nhiệm.',
   heroHeadline: [
-    'Ngôn từ Sư phạm',
+    'Ngôn ngữ Sư phạm',
     'trong Kỷ nguyên Số',
     '& Trí tuệ Nhân tạo.',
   ],
   heroSummary:
-    'Hồ sơ năng lực số (Digital Portfolio) tổng hợp hành trình rèn luyện 6 nhóm năng lực cốt lõi — từ tổ chức dữ liệu, thẩm định học thuật, kỹ thuật Prompt Engineering đến sáng tạo nội dung và đạo đức AI cho người giáo viên Ngữ văn tương lai.',
+    'Portfolio tổng hợp hành trình rèn luyện 6 nhóm năng lực cốt lõi — từ tổ chức dữ liệu, thẩm định học thuật, kỹ thuật Prompt Engineering đến sáng tạo nội dung và đạo đức AI cho người giáo viên Ngữ văn tương lai.',
   interests: [
     'Học & cảm thụ Văn học',
     'Viết lách & biên tập học thuật',
@@ -35,12 +35,10 @@ export const studentProfile = {
     'Ứng dụng AI có trách nhiệm',
   ],
   strengths: [
-    'Tư duy ngôn ngữ mạch lạc, viết luận & phân tích tác phẩm giàu cảm xúc',
-    'Khả năng biên tập, cấu trúc ý tưởng logic và kiểm chứng nguồn tin',
-    'Kết hợp tư duy nhân văn với công cụ số để tạo trải nghiệm học tập sinh động',
+    'Đọc văn học, viết lách và chăm chút cho từng câu chữ là cách mình thư giãn cũng như nuôi dưỡng cảm hứng mỗi ngày. Bên cạnh đó, mình rất thích mày mò các công cụ thiết kế số và AI để làm mới những nội dung quen thuộc theo cách sáng tạo, sinh động hơn.',
   ],
   learningGoals: [
-    'Làm chủ 6 nhóm năng lực số cốt lõi theo Khung năng lực số cho sinh viên ĐHQGHN và Khung năng lực AI 4 tầng của Trường ĐH Giáo dục.',
+    'Làm chủ 6 nhóm năng lực số cốt lõi cho sinh viên ĐHQGHN và Khung năng lực AI 4 tầng của Trường ĐH Giáo dục.',
     'Ứng dụng linh hoạt AI tạo sinh để thiết kế giáo án, câu hỏi đọc hiểu và học liệu đa phương tiện môn Ngữ văn THPT.',
     'Xây dựng bản lĩnh tư duy phản biện, năng lực kiểm chứng thông tin và chuẩn mực liêm chính học thuật trong mọi sản phẩm viết.',
   ],
@@ -62,11 +60,11 @@ export const projects = [
     shortTitle: 'Quản lý tệp & thư mục',
     title: 'Tổ chức hệ thống tệp tin, thư mục khoa học và quy tắc đặt tên chuẩn hóa',
     oneLineSummary:
-      'Thực hành vòng đời quản trị dữ liệu trên Windows File Explorer và thiết kế chuẩn đặt tên tệp nhất quán phục vụ học tập ngành Sư phạm Ngữ văn.',
+      'Thực hành vòng đời quản trị dữ liệu trên Windows File Explorer và thiết kế chuẩn đặt tên tệp nhất quán phục vụ học tập.',
     competency: 'Vận hành thiết bị & Quản trị dữ liệu số',
     tools: ['Windows File Explorer', 'Quy tắc đặt tên tệp', 'Vòng đời dữ liệu', 'Sao lưu 3-2-1'],
     objective:
-      'Thành thạo toàn bộ 12 bước thao tác quản trị tệp tin và thư mục trên Windows File Explorer, đồng thời xây dựng hệ thống phân cấp thư mục và quy tắc đặt tên tệp khoa học phục vụ học tập ngành Sư phạm Ngữ văn.',
+      'Thành thạo toàn bộ 12 bước thao tác quản trị tệp tin và thư mục trên Windows File Explorer, đồng thời xây dựng hệ thống phân cấp thư mục và quy tắc đặt tên tệp khoa học phục vụ học tập.',
     processSteps: [
       {
         step: '01',
@@ -149,11 +147,11 @@ export const projects = [
       namingBreakdown: [
         { token: 'YYYYMMDD', meaning: 'Ngày cập nhật (ISO 8601)', rationale: 'Tự động sắp xếp đúng trình tự thời gian từ cũ đến mới trên mọi hệ điều hành.' },
         { token: 'MaMon', meaning: 'Mã học phần / Dự án (VD: CNS, SPNV, VHVN)', rationale: 'Nhóm nhanh tài liệu theo môn học ngay cả khi dùng thanh tìm kiếm toàn hệ thống.' },
-        { token: 'TenTaiLieu', meaning: 'Tên nội dung PascalCase, không dấu, không khoảng trắng', rationale: 'Tránh lỗi mã hóa đường dẫn (URL encoding) khi tải lên LMS hoặc chia sẻ liên nền tảng.' },
+        { token: 'TenTaiLieu', meaning: 'Tên nội dung PascalCase, không dấu, không khoảng trắng', rationale: 'Tránh lỗi mã hóa đường dẫn khi tải lên LMS hoặc chia sẻ liên nền tảng.' },
         { token: 'vX.Y', meaning: 'Kiểm soát phiên bản (v1.0 nháp, v2.0 góp ý, vFinal nộp)', rationale: 'Loại bỏ hoàn toàn tình trạng "ban_cuoi_cung_fix_lai.docx", dễ truy vết lịch sử chỉnh sửa.' },
       ],
       principles: [
-        'Quy tắc 3 tầng chiều sâu (Max 3-Level Depth): Giới hạn tối đa 3 cấp thư mục con để đảm bảo truy cập bất kỳ tệp nào trong ≤ 3 cú nhấp chuột.',
+        'Quy tắc 3 tầng chiều sâu: Giới hạn tối đa 3 cấp thư mục con để đảm bảo truy cập bất kỳ tệp nào trong ≤ 3 cú nhấp chuột.',
         'Đánh số tiền tố 00–09: Cố định thứ tự hiển thị theo quy trình tư duy (01_TaiLieu → 02_BaiTap → 03_DuAn → 04_SanPham_Nop) thay vì để máy tính tự xếp theo bảng chữ cái.',
         'Nguyên tắc sao lưu 3-2-1: 3 bản sao (máy tính cá nhân, Google Drive, ổ cứng/USB), 2 định dạng lưu trữ, 1 bản đồng bộ đám mây.',
       ],
@@ -194,7 +192,7 @@ export const projects = [
               badge: 'Học phần hiện tại',
               children: [
                 { id: 'f-02-1', name: '20261018_CNS_Bai01_QuanLyTepThuMuc_vFinal.docx', type: 'file', meta: 'Bài 1.4 · Kèm 11 ảnh minh chứng' },
-                { id: 'f-02-2', name: '20261024_CNS_Bai02_TimKiemHocThuatNguVan_vFinal.docx', type: 'file', meta: 'Bài 2.4 · 10 nguồn thẩm định Harvard' },
+                { id: 'f-02-2', name: '20261024_CNS_Bai02_TimKiemHocThuatNguVan_vFinal.docx', type: 'file', meta: 'Bài 2.4 · 10 nguồn thẩm định' },
                 { id: 'f-02-3', name: '20261102_CNS_Bai03_PromptEngineering_vFinal.docx', type: 'file', meta: 'Bài 3.4 · 3 tác vụ so sánh Before-After' },
                 { id: 'f-02-4', name: '20261115_CNS_Bai04_HopTacTrucTuyenSEL_vFinal.docx', type: 'file', meta: 'Bài 4.4 · Nhật ký 7 ngày Google Workspace' },
                 { id: 'f-02-5', name: '20261128_CNS_Bai05_InfographicSongXanh_vFinal.docx', type: 'file', meta: 'Bài 5.4 · ChatGPT + DALL·E + Canva AI' },
@@ -245,9 +243,9 @@ export const projects = [
     oneLineSummary:
       'Kết hợp linh hoạt 6 toán tử tìm kiếm nâng cao và bộ tiêu chí CRAAP / thang 25 điểm để thẩm định 10 công trình khoa học trong nước & quốc tế.',
     competency: 'Khai thác dữ liệu & Năng lực thông tin học thuật',
-    tools: ['Google Scholar', 'Crossref / DOI', 'Toán tử nâng cao', 'Tiêu chí CRAAP', 'Trích dẫn Harvard'],
+    tools: ['Google Scholar', 'Crossref / DOI', 'Toán tử nâng cao', 'Tiêu chí CRAAP'],
     objective:
-      'Thu thập tối thiểu 10 nguồn học thuật đáng tin cậy (trong đó có ít nhất 5 bài báo khoa học có phản biện) về chủ đề “Ứng dụng công nghệ số và trí tuệ nhân tạo trong dạy học Ngữ văn ở trường THPT”, đánh giá độ tin cậy theo hệ thống tiêu chí minh bạch và trích dẫn chuẩn Harvard.',
+      'Thu thập tối thiểu 10 nguồn học thuật đáng tin cậy (trong đó có ít nhất 5 bài báo khoa học có phản biện) về chủ đề “Ứng dụng công nghệ số và trí tuệ nhân tạo trong dạy học Ngữ văn ở trường THPT”, đánh giá độ tin cậy theo hệ thống tiêu chí minh bạch và trích dẫn.',
     processSteps: [
       {
         step: '01',
@@ -256,7 +254,7 @@ export const projects = [
       },
       {
         step: '02',
-        title: 'Triển khai truy vấn đa toán tử (> 4 toán tử)',
+        title: 'Triển khai truy vấn đa toán tử',
         detail: 'Phối hợp đồng thời "", site:, filetype:, intitle:, OR, - (loại trừ) và giới hạn năm xuất bản để loại bỏ blog không kiểm chứng và chỉ giữ lại bài báo học thuật có DOI.',
       },
       {
@@ -266,17 +264,17 @@ export const projects = [
       },
       {
         step: '04',
-        title: 'Tổng hợp tri thức & chuẩn hóa thư mục Harvard',
+        title: 'Tổng hợp tri thức & chuẩn hóa thư mục',
         detail: 'Đối chiếu chéo giữa nghiên cứu quốc tế (Godoy 2023, Msambwa et al. 2024, Juvonen & Nilsberth 2021) với bối cảnh Việt Nam (Đặng Thị Ngọc Lan & Lã Phương Thúy 2026) để đề xuất 4 định hướng sư phạm.',
       },
     ],
     deepAnalysis: {
       title: 'Phân tích chiến lược tìm kiếm, lọc nhiễu và giới hạn học thuật',
       intro:
-        'Kết quả tìm kiếm thô trên Google cho từ khóa "AI trong dạy học Ngữ văn" trả về hàng triệu trang, phần lớn là tin tức quảng bá hoặc bài đăng mạng xã hội thiếu chứng cứ thực nghiệm. Chiến lược tìm kiếm đa toán tử giúp thu hẹp tập kết quả xuống đúng các công trình có phản biện (peer-reviewed).',
+        'Kết quả tìm kiếm thô trên Google cho từ khóa "AI trong dạy học Ngữ văn" trả về hàng triệu trang, phần lớn là tin tức quảng bá hoặc bài đăng mạng xã hội thiếu chứng cứ thực nghiệm. Chiến lược tìm kiếm đa toán tử giúp thu hẹp tập kết quả xuống đúng các công trình có phản biện.',
       insights: [
         {
-          heading: 'Kỹ thuật lọc nhiễu đa tầng (Noise Filtering)',
+          heading: 'Kỹ thuật lọc nhiễu đa tầng',
           body: 'Kết hợp dấu ngoặc kép "" để khóa cụm thuật ngữ chuyên ngành, site:.edu.vn / site:doi.org để neo tên miền học thuật, filetype:pdf để lấy toàn văn bài báo, và toán tử loại trừ -quangcao -blog -facebook nhằm loại bỏ hoàn toàn nguồn thương mại.',
         },
         {
@@ -456,10 +454,10 @@ export const projects = [
     title: 'Thiết kế, thử nghiệm và phân tích cơ chế LLM qua 3 tác vụ Prompt Engineering',
     oneLineSummary:
       'So sánh trực quan Prompt Cơ bản → Cải tiến → Nâng cao trên 3 tác vụ học tập (Tóm tắt, Giải thích OOP, Câu hỏi ôn tập Bloom) và lý giải cơ chế hoạt động của LLM.',
-    competency: 'Tương tác hiệu quả với Trí tuệ nhân tạo (Prompt Engineering)',
+    competency: 'Tương tác hiệu quả với Trí tuệ nhân tạo',
     tools: ['ChatGPT', 'Role Prompting', 'Chain-of-Thought', 'Few-Shot Examples', 'Thang tư duy Bloom'],
     objective:
-      'Thử nghiệm cải tiến câu lệnh (Prompt) qua 3 cấp độ trên 3 tác vụ học tập điển hình của sinh viên đại học, đánh giá định tính chất lượng đầu ra và phân tích bản chất cơ chế dự đoán token/ngữ cảnh của Mô hình Ngôn ngữ Lớn (LLM).',
+      'Thử nghiệm cải tiến câu lệnh qua 3 cấp độ trên 3 tác vụ học tập điển hình của sinh viên đại học, đánh giá định tính chất lượng đầu ra và phân tích bản chất cơ chế dự đoán token/ngữ cảnh của Mô hình Ngôn ngữ Lớn (LLM).',
     processSteps: [
       {
         step: '01',
@@ -469,7 +467,7 @@ export const projects = [
       {
         step: '02',
         title: 'Nâng cấp Prompt theo cấu trúc kỹ thuật 6 thành phần',
-        detail: 'Chuyển hóa từ câu lệnh 1 dòng mơ hồ sang Prompt Nâng cao hội tụ: Role (Vai trò), Context (Đối tượng), Task (Nhiệm vụ), Constraints (Ràng buộc), Format (Định dạng) và Few-Shot / Chain-of-Thought.',
+        detail: 'Chuyển hóa từ câu lệnh 1 dòng mơ hồ sang Prompt Nâng cao hội tụ: Role, Context, Task, Constraints, Format và Few-Shot / Chain-of-Thought.',
       },
       {
         step: '03',
@@ -487,9 +485,9 @@ export const projects = [
       mechanisms: [
         {
           code: 'M1',
-          name: 'Giảm thiểu độ mơ hồ (Ambiguity Reduction)',
+          name: 'Giảm thiểu độ mơ hồ',
           explanation:
-            'LLM dự đoán chuỗi từ tiếp theo dựa trên phân phối xác suất điều kiện P(w_t | context). Khi prompt quá ngắn và chung chung, phân phối xác suất bị dàn trải (entropy cao), buộc mô hình chọn phương án "trung bình an toàn" — tức câu trả lời bề nổi, dàn trải. Prompt nâng cao thu hẹp không gian tìm kiếm đúng vào vùng tri thức mục tiêu.',
+            'LLM dự đoán chuỗi từ tiếp theo dựa trên phân phối xác suất điều kiện P(w_t | context). Khi prompt quá ngắn và chung chung, phân phối xác suất bị dàn trải, buộc mô hình chọn phương án "trung bình an toàn" — tức câu trả lời bề nổi, dàn trải. Prompt nâng cao thu hẹp không gian tìm kiếm đúng vào vùng tri thức mục tiêu.',
         },
         {
           code: 'M2',
@@ -501,7 +499,7 @@ export const projects = [
           code: 'M3',
           name: 'Phân rã suy luận bằng Chain-of-Thought (CoT)',
           explanation:
-            'Yêu cầu AI suy luận từng bước (Bước 1 → Bước 4) giúp tạo ra các token trung gian làm "bộ nhớ đệm lập luận" (working memory), ngăn mô hình nhảy cóc tới kết luận hời hợt và đảm bảo nhịp dẫn dắt sư phạm từ trực quan đến trừu tượng.',
+            'Yêu cầu AI suy luận từng bước (Bước 1 → Bước 4) giúp tạo ra các token trung gian làm bộ nhớ đệm lập luận, ngăn mô hình nhảy cóc tới kết luận hời hợt và đảm bảo nhịp dẫn dắt sư phạm từ trực quan đến trừu tượng.',
         },
         {
           code: 'M4',
@@ -511,12 +509,12 @@ export const projects = [
         },
       ],
       goldenRules: [
-        'Gán vai trò cụ thể (Role) ngay câu mở đầu',
-        'Cung cấp ngữ cảnh & đối tượng người đọc (Context)',
-        'Chia nhỏ bước suy luận (Chain-of-Thought)',
-        'Giới hạn hình thức & độ dài đầu ra (Constraints & Format)',
-        'Sử dụng ẩn dụ đời sống & ví dụ mẫu (Analogy & Few-Shot)',
-        'Tạo vòng lặp kiểm tra hiểu bài (Interactive Learning)',
+        'Gán vai trò cụ thể ngay câu mở đầu',
+        'Cung cấp ngữ cảnh & đối tượng người đọc',
+        'Chia nhỏ bước suy luận',
+        'Giới hạn hình thức & độ dài đầu ra',
+        'Sử dụng ẩn dụ đời sống & ví dụ mẫu',
+        'Tạo vòng lặp kiểm tra hiểu bài',
       ],
     },
     interactiveData: {
@@ -529,7 +527,7 @@ export const projects = [
           techniques: ['Role Prompting', 'Output Formatting', 'Word-count Constraint'],
           before: {
             version: 'Prompt Ban đầu',
-            prompt: '"Tóm tắt bài viết sau giúp tôi: [Dán nội dung bài đọc]"',
+            prompt: '"Tóm tắt bài viết sau giúp tôi: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
             aiOutput:
               'Hiệu ứng nhà kính là hiện tượng các khí trong khí quyển giữ nhiệt làm Trái Đất nóng lên. Hiện nay việc đốt nhiều nhiên liệu hóa thạch và chặt phá rừng làm lượng khí thải tăng cao, gây ra biến đổi khí hậu toàn cầu. Nhiệt độ tăng khiến băng tan ở hai cực và thời tiết ngày càng khắc nghiệt hơn. Do đó con người cần bảo vệ môi trường và giảm ô nhiễm để hạn chế các tác động xấu trong tương lai.',
             evaluation:
@@ -540,7 +538,7 @@ export const projects = [
           intermediate: {
             version: 'Prompt Cải tiến',
             prompt:
-              '"Hãy tóm tắt bài đọc sau trong khoảng 200–300 từ. Chia bản tóm tắt thành 3 phần: (1) Ý chính, (2) Các luận điểm hỗ trợ/nguyên nhân, và (3) Kết luận/Giải pháp. Bài đọc: [Dán nội dung bài đọc]"',
+              '"Hãy tóm tắt bài đọc sau trong khoảng 200–300 từ. Chia bản tóm tắt thành 3 phần: (1) Ý chính, (2) Các luận điểm hỗ trợ/nguyên nhân, và (3) Kết luận/Giải pháp. Bài đọc: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
             aiOutput:
               '1. Ý chính:\nHiệu ứng nhà kính gia tăng do hoạt động của con người là nguyên nhân trực tiếp thúc đẩy biến đổi khí hậu toàn cầu, ảnh hưởng sâu rộng đến hệ sinh thái và đời sống.\n\n2. Nguyên nhân & luận điểm hỗ trợ:\n- Khí CO₂ và CH₄ tăng mạnh từ quá trình đốt than đá, dầu mỏ, khí đốt tự nhiên.\n- Phá rừng và đô thị hóa làm suy giảm khả năng hấp thụ carbon tự nhiên.\n- Hệ quả rõ rệt gồm nhiệt độ trung bình tăng, băng tan, nước biển dâng và thiên tai cực đoan.\n\n3. Kết luận & Giải pháp:\nCần giảm phát thải khí nhà kính, ưu tiên năng lượng tái tạo và nâng cao ý thức tiết kiệm năng lượng để phát triển bền vững.',
             evaluation:
@@ -551,7 +549,7 @@ export const projects = [
           after: {
             version: 'Prompt Nâng cao',
             prompt:
-              '"Bạn là một giáo sư chuyên ngành Khoa học Môi trường. Hãy đọc và tóm tắt bài nghiên cứu dưới đây cho sinh viên đại học năm nhất.\nYêu cầu:\n1. Trích xuất 3–5 từ khóa quan trọng nhất.\n2. Trình bày nội dung chính dạng bullet points, chia rõ: Nguyên nhân, Hậu quả, Giải pháp.\n3. Viết một đoạn tóm tắt siêu ngắn (dưới 50 từ) để ôn tập nhanh trước kỳ thi.\nBài đọc: [Dán nội dung bài đọc]"',
+              '"Bạn là một giáo sư chuyên ngành Khoa học Môi trường. Hãy đọc và tóm tắt bài nghiên cứu dưới đây cho sinh viên đại học năm nhất.\nYêu cầu:\n1. Trích xuất 3–5 từ khóa quan trọng nhất.\n2. Trình bày nội dung chính dạng bullet points, chia rõ: Nguyên nhân, Hậu quả, Giải pháp.\n3. Viết một đoạn tóm tắt siêu ngắn (dưới 50 từ) để ôn tập nhanh trước kỳ thi.\nBài đọc: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
             aiOutput:
               '• Từ khóa trọng tâm: Hiệu ứng nhà kính, Khí nhà kính (CO₂, CH₄), Bức xạ hồng ngoại, Biến đổi khí hậu, Phát thải ròng bằng 0 (Net Zero).\n\n• Nguyên nhân:\n- Đốt nhiên liệu hóa thạch trong giao thông và sản xuất công nghiệp.\n- Phá rừng quy mô lớn làm giảm khả năng hấp thụ CO₂ của sinh quyển.\n- Nông nghiệp và chất thải sinh hoạt giải phóng lượng lớn khí mêtan (CH₄).\n\n• Hậu quả:\n- Nhiệt độ trung bình toàn cầu tăng, phá vỡ cân bằng sinh thái.\n- Băng hai cực tan nhanh kéo theo nước biển dâng, đe dọa vùng ven biển.\n- Gia tăng thời tiết cực đoan (hạn hán, bão lũ), ảnh hưởng an ninh lương thực.\n\n• Giải pháp:\n- Chuyển dịch sang năng lượng tái tạo (mặt trời, gió), nâng cao hiệu suất năng lượng.\n- Phục hồi rừng tự nhiên và đẩy mạnh kinh tế tuần hoàn.\n- Thay đổi thói quen tiêu dùng bền vững ở cấp độ cá nhân và cộng đồng.\n\n• Tóm tắt ôn thi nhanh (42 từ):\nHiệu ứng nhà kính xảy ra khi khí CO₂, CH₄ giữ nhiệt trong khí quyển, khiến Trái Đất nóng lên do đốt nhiên liệu hóa thạch và phá rừng. Hậu quả là băng tan, thời tiết cực đoan; cần giảm phát thải và chuyển sang năng lượng sạch.',
             evaluation:
@@ -674,7 +672,7 @@ export const projects = [
     competency: 'Giao tiếp & Hợp tác trong môi trường số',
     tools: ['Google Docs', 'Google Drive', 'Google Chat', 'Quy trình 7 ngày'],
     objective:
-      'Ứng dụng đồng bộ 3 nhóm công cụ hợp tác trực tuyến (Soạn thảo đồng thời – Lưu trữ phân quyền – Giao tiếp tức thời) trong 07 ngày để hoàn thiện dự án nhóm “Ảnh hưởng của giáo dục cảm xúc đến hành vi học đường của học sinh THPT”, đảm nhận vai trò phụ trách tìm kiếm tài liệu và viết nội dung cốt lõi.',
+      'Ứng dụng đồng bộ 3 nhóm công cụ hợp tác trực tuyến trong 07 ngày để hoàn thiện dự án nhóm “Ảnh hưởng của giáo dục cảm xúc đến hành vi học đường của học sinh THPT”, đảm nhận vai trò phụ trách tìm kiếm tài liệu và viết nội dung cốt lõi.',
     processSteps: [
       {
         step: '01',
@@ -716,7 +714,7 @@ export const projects = [
           tool: 'Google Chat',
           feature: 'Trao đổi tập trung gắn Deep-Link tài liệu + Nhắc mốc tiến độ',
           optimization:
-            'Giảm phân tán thông tin đa nền tảng; mỗi cập nhật tiến độ đều đính kèm trực tiếp link Google Docs giúp thành viên mở đúng đoạn cần góp ý chỉ sau 1 cú nhấp.',
+            'Giảm phân tán thông tin đa nền tảng; mỗi cập nhật tiến độ đều đính kèm trực tiếp link Google Docs giúp thành viên mở đúng đoạn cần góp ý.',
         },
       ],
       challengesSolved: [
@@ -730,7 +728,7 @@ export const projects = [
         },
         {
           challenge: 'Áp lực cân đối thời gian giữa tìm tài liệu, viết bài và biên tập',
-          solution: 'Chia nhỏ thành lộ trình 7 ngày (micro-milestones), hoàn tất từng đầu mục và lưu trữ ngay lập tức.',
+          solution: 'Chia nhỏ thành lộ trình 7 ngày, hoàn tất từng đầu mục và lưu trữ ngay lập tức.',
         },
       ],
     },
@@ -930,7 +928,7 @@ export const projects = [
       challenges: [
         {
           id: 'hallucination',
-          title: 'Ảo giác AI (Hallucination) & Diễn giải sai văn bản văn học',
+          title: 'Ảo giác AI & Diễn giải sai văn bản văn học',
           risk: 'AI có thể bịa đặt tài liệu tham khảo không tồn tại, trích sai câu thơ hoặc áp đặt một cách hiểu phẳng lì làm mất tính đa nghĩa của tác phẩm nghệ thuật.',
           solution: 'Áp dụng quy trình kiểm chứng 3 lớp: Đối chiếu nguyên văn tác phẩm gốc & SGK GDPT 2018 → Xác minh mã DOI trên Crossref/Google Scholar → Yêu cầu học sinh bảo vệ nhận định bằng dẫn chứng trực tiếp từ văn bản.',
         },
@@ -944,11 +942,11 @@ export const projects = [
           id: 'privacy',
           title: 'Rò rỉ quyền riêng tư & Dữ liệu nhạy cảm',
           risk: 'Tải lên thông tin cá nhân, hồ sơ học sinh hoặc tài liệu nghiên cứu chưa công bố vào công cụ AI công cộng có thể dẫn tới lưu trữ và huấn luyện lại trái phép.',
-          solution: 'Tuyệt đối ẩn danh hóa (anonymize) mọi dữ liệu trước khi nhập prompt; tắt tùy chọn chia sẻ lịch sử huấn luyện mô hình; không tải tệp chứa thông tin định danh cá nhân.',
+          solution: 'Tuyệt đối ẩn danh hóa mọi dữ liệu trước khi nhập prompt; tắt tùy chọn chia sẻ lịch sử huấn luyện mô hình; không tải tệp chứa thông tin định danh cá nhân.',
         },
         {
           id: 'bias',
-          title: 'Thiên kiến dữ liệu (Algorithmic Bias) & Phụ thuộc tư duy',
+          title: 'Thiên kiến dữ liệu & Phụ thuộc tư duy',
           risk: 'Dữ liệu huấn luyện thiên lệch văn hóa có thể khiến AI diễn giải thiếu tinh tế các giá trị văn học dân tộc và khiến người học thụ động tiếp nhận đáp án có sẵn.',
           solution: 'Thiết kế hoạt động “Đối thoại phản biện với AI”: để người học tự đọc và hình thành cảm nhận trước, sau đó mới so sánh và chỉ ra điểm bất hợp lý trong câu trả lời của AI.',
         },
@@ -973,7 +971,7 @@ export const projects = [
           num: '02',
           title: 'Luôn kiểm chứng thông tin',
           summary: 'Không mặc định câu trả lời của AI là chân lý; đối chiếu với giáo trình và nguồn học thuật.',
-          policyLink: 'Liên kết Khung năng lực AI Tầng 4: Tư duy phản biện trước hiện tượng ảo giác AI (hallucination).',
+          policyLink: 'Liên kết Khung năng lực AI Tầng 4: Tư duy phản biện trước hiện tượng ảo giác AI.',
           action: 'Kiểm tra chéo mọi trích dẫn thơ/văn và mã DOI với văn bản gốc trước khi đưa vào bài làm.',
         },
         {
@@ -981,7 +979,7 @@ export const projects = [
           title: 'Minh bạch trong sử dụng',
           summary: 'Khai báo rõ tên công cụ, mục đích và phạm vi hỗ trợ của AI trong mọi sản phẩm học thuật.',
           policyLink: 'Liên kết Chính sách VNU-UED (Nguyên tắc 2): Yêu cầu tuyên bố và báo cáo minh bạch đối với sản phẩm có sử dụng AI.',
-          action: 'Đính kèm mục "Tuyên bố sử dụng công cụ AI" và trích dẫn chuẩn Harvard (OpenAI, 2026) ở cuối báo cáo.',
+          action: 'Đính kèm mục "Tuyên bố sử dụng công cụ AI" và trích dẫn (OpenAI, 2026) ở cuối báo cáo.',
         },
         {
           num: '04',
@@ -1013,7 +1011,7 @@ export const projects = [
         },
       ],
       aiDeclaration:
-        'Trong quá trình thực hiện bài thuyết trình “Ứng dụng trí tuệ nhân tạo trong dạy học Ngữ văn ở trường THPT” và hoàn thiện Digital Portfolio, tôi sử dụng công cụ AI tạo sinh ở vai trò gợi ý ý tưởng, hỗ trợ cấu trúc và phản biện. Toàn bộ nội dung đã được đối chiếu với kiến thức chuyên môn, văn bản gốc và chịu trách nhiệm hoàn toàn bởi cá nhân người học.',
+        'Trong quá trình thực hiện bài thuyết trình “Ứng dụng trí tuệ nhân tạo trong dạy học Ngữ văn ở trường THPT” và hoàn thiện Portfolio, tôi sử dụng công cụ AI tạo sinh ở vai trò gợi ý ý tưởng, hỗ trợ cấu trúc và phản biện. Toàn bộ nội dung đã được đối chiếu với kiến thức chuyên môn, văn bản gốc và chịu trách nhiệm hoàn toàn bởi cá nhân người học.',
       boundaryMatrix: [
         { valid: 'Sử dụng AI để gợi ý ý tưởng, lập dàn ý tham khảo', invalid: 'Yêu cầu AI viết toàn bộ bài rồi nộp như sản phẩm cá nhân' },
         { valid: 'Nhờ AI giải thích thuật ngữ hoặc khái niệm khó', invalid: 'Sao chép câu trả lời của AI mà không đọc hiểu, kiểm chứng' },
@@ -1075,7 +1073,7 @@ export const reflectionData = {
   quote:
     '“Một giáo viên Ngữ văn giỏi trong thời đại AI không phải là người sử dụng được nhiều công cụ nhất, mà là người biết làm chủ công nghệ bằng tư duy độc lập, sự nhạy cảm ngôn từ và trách nhiệm học thuật để giúp học sinh học tập sâu sắc hơn.”',
   personalStory:
-    'Bước vào môn “Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo” với xuất phát điểm là một sinh viên ngành Sư phạm Ngữ văn yêu thích viết lách và cảm thụ văn chương, tôi từng nghĩ công nghệ số là lĩnh vực khô khan và khá xa lạ với chuyên ngành của mình. Tuy nhiên, hành trình đi qua 6 bài tập thành phần và trực tiếp hệ thống hóa tất cả vào không gian Digital Portfolio này đã thay đổi hoàn toàn góc nhìn ấy. Mỗi kỹ năng — từ cách đặt tên một tệp tin khoa học, lọc một bài báo có mã DOI, viết một câu lệnh Prompt có cấu trúc, đến điều phối nhóm trên Google Workspace hay phản biện đạo đức AI — đều gắn chặt với năng lực tổ chức tư duy và năng lực nghề nghiệp của một nhà giáo tương lai.',
+    'Bước vào môn “Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo” với xuất phát điểm là một sinh viên ngành Sư phạm Ngữ văn yêu thích viết lách và cảm thụ văn chương, tôi từng nghĩ công nghệ số là lĩnh vực khô khan và khá xa lạ với chuyên ngành của mình. Tuy nhiên, hành trình đi qua 6 bài tập thành phần và trực tiếp hệ thống hóa tất cả vào không gian Portfolio này đã thay đổi hoàn toàn góc nhìn ấy. Mỗi kỹ năng — từ cách đặt tên một tệp tin khoa học, lọc một bài báo có mã DOI, viết một câu lệnh Prompt có cấu trúc, đến điều phối nhóm trên Google Workspace hay phản biện đạo đức AI — đều gắn chặt với năng lực tổ chức tư duy và năng lực nghề nghiệp của một nhà giáo tương lai.',
   coreMasteries: [
     {
       code: '01',
@@ -1103,9 +1101,9 @@ export const reflectionData = {
       title: 'Điểm tâm đắc nhất',
       subtitle: 'Kết nối chiều sâu Sư phạm Ngữ văn với tư duy công nghệ',
       points: [
-        'Tự tay thẩm định 10 công trình khoa học Việt Nam & quốc tế về ứng dụng AI trong dạy học Ngữ văn THPT và chuẩn hóa trích dẫn Harvard.',
+        'Tự tay thẩm định 10 công trình khoa học Việt Nam & quốc tế về ứng dụng AI trong dạy học Ngữ văn THPT và chuẩn hóa trích dẫn.',
         'Thiết kế hoạt động dạy học lớp 10 “Đối thoại với AI để khám phá thơ”, biến AI từ công cụ làm hộ thành đối tượng để học sinh rèn tư duy phản biện.',
-        'Xây dựng thành công một Digital Portfolio tối giản, chỉn chu, đồng bộ từ giao diện web tương tác đến bản xuất PDF lưu trữ.',
+        'Xây dựng thành công một Portfolio tối giản, chỉn chu, đồng bộ từ giao diện web tương tác đến bản xuất PDF lưu trữ.',
       ],
     },
     biggestChallenge: {
@@ -1113,7 +1111,7 @@ export const reflectionData = {
       subtitle: 'Cân bằng giữa tốc độ của AI và bản sắc tư duy cá nhân',
       points: [
         'Thách thức: Khi mới tiếp cận AI tạo sinh ở Bài 03 và Bài 05, đầu ra của AI thường mượt mà nhưng chung chung, thiếu chiều sâu cảm thụ văn học và tiềm ẩn nguy cơ sai lệch nguồn trích dẫn.',
-        'Cách vượt qua: Áp dụng kỷ luật kiểm chứng 3 lớp (đối chiếu văn bản gốc – xác minh DOI – biên tập lại bằng văn phong cá nhân), kết hợp chia nhỏ câu lệnh theo chuỗi tư duy (Chain-of-Thought) thay vì chấp nhận câu trả lời đầu tiên.',
+        'Cách vượt qua: Áp dụng kỷ luật kiểm chứng 3 lớp (đối chiếu văn bản gốc – xác minh DOI – biên tập lại bằng văn phong cá nhân), kết hợp chia nhỏ câu lệnh theo chuỗi tư duy thay vì chấp nhận câu trả lời đầu tiên.',
         'Bài học cốt lõi: Tốc độ của công nghệ chỉ thực sự có giá trị khi đi cùng chiều sâu phản biện và dấu ấn cá nhân của người viết.',
       ],
     },
@@ -1143,7 +1141,7 @@ export const reflectionData = {
       title: 'Giáo viên Ngữ văn thế hệ mới & Người viết chuyên nghiệp',
       items: [
         'Trở thành giáo viên Ngữ văn vừa giàu năng lực cảm thụ – viết lách, vừa dẫn dắt học sinh sử dụng AI có đạo đức và tư duy phản biện.',
-        'Tiếp tục mở rộng Digital Portfolio này thành hồ sơ nghề nghiệp sống (Living Teaching Portfolio) lưu giữ giáo án, bài nghiên cứu và sáng tác cá nhân.',
+        'Tiếp tục mở rộng Portfolio này thành hồ sơ nghề nghiệp sống (Living Teaching Portfolio) lưu giữ giáo án, bài nghiên cứu và sáng tác cá nhân.',
       ],
     },
   ],

@@ -159,7 +159,7 @@ export function JourneyProgressRail({ activeIndex = 0, onSelectProject, projects
         <div className="flex items-center gap-2">
           <GoldStarburst className="star-twinkle h-3.5 w-3.5 text-[#D9BD8A]" />
           <span className="font-mono text-[10.5px] font-medium tracking-[0.2em] text-[#776250] uppercase">
-            Hành trình năng lực số · A Journey of Wonder
+            A Journey of Wonder
           </span>
         </div>
         <span className="font-editorial text-sm font-semibold italic text-[#776250]">

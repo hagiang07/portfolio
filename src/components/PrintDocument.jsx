@@ -15,7 +15,7 @@ export default function PrintDocument({ profile, projects, reflection }) {
           <span>{profile.semester}</span>
         </div>
         <p className="mt-4 font-mono text-[9pt] font-bold tracking-widest text-[#776250] uppercase">
-          BÀI TẬP DỰ ÁN CUỐI KỲ · DIGITAL PORTFOLIO
+          PORTFOLIO
         </p>
         <h1 className="mt-2 text-2xl font-extrabold text-[#2B2520]">
           {profile.course}
@@ -57,7 +57,7 @@ export default function PrintDocument({ profile, projects, reflection }) {
           </div>
           <div>
             <h2 className="font-mono text-[9pt] font-bold text-[#776250] uppercase">
-              Mục tiêu của Digital Portfolio
+              Mục tiêu của Portfolio
             </h2>
             <ul className="mt-2 list-disc space-y-1 pl-4 text-[#333333]">
               {profile.portfolioPurpose.map((p, i) => (
@@ -158,7 +158,7 @@ export default function PrintDocument({ profile, projects, reflection }) {
               </table>
               {p.interactiveData.harvardReferences && (
                 <div className="print-avoid-break border border-[#E5DDD3] p-2.5 text-[8pt]">
-                  <p className="font-mono font-bold text-[#776250]">TÀI LIỆU THAM KHẢO CHUẨN HARVARD:</p>
+                  <p className="font-mono font-bold text-[#776250]">TÀI LIỆU THAM KHẢO:</p>
                   <ol className="mt-1 list-decimal space-y-0.5 pl-4 text-[#333333]">
                     {p.interactiveData.harvardReferences.map((r, i) => (
                       <li key={i}>{r}</li>
@@ -331,7 +331,7 @@ export default function PrintDocument({ profile, projects, reflection }) {
             PHẦN 03 · TỔNG KẾT & ĐÁNH GIÁ BẢN THÂN
           </p>
           <h2 className="mt-1 text-lg font-extrabold">
-            Trải nghiệm cá nhân, sự trưởng thành & Lộ trình phát triển
+            Trải nghiệm cá nhân & Lộ trình phát triển
           </h2>
         </div>
 

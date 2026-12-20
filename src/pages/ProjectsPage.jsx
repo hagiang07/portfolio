@@ -80,10 +80,6 @@ export default function ProjectsPage({
                   06 Bài tập thành phần · <span className="italic text-[#776250]">Mục 1.4 – 6.4</span>
                 </h1>
               </div>
-              <p className="max-w-md text-xs leading-relaxed text-[#6E6257] sm:text-sm">
-                Nhấn vào từng tấm thẻ hành trình để mở không gian chi tiết với minh họa tương tác,
-                phân tích chuyên sâu và minh chứng thực tế.
-              </p>
             </div>
 
             <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -147,7 +143,7 @@ export default function ProjectsPage({
                           ))}
                         </div>
                         <div className="mt-4 flex items-center justify-between font-mono text-[11px] font-medium text-[#776250]">
-                          <span className="link-wonder">Mở phân tích & minh chứng</span>
+                          <span className="link-wonder">Xem chi tiết hơn</span>
                           <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
                         </div>
                       </div>
