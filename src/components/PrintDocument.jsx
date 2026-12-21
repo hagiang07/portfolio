@@ -120,7 +120,7 @@ export default function PrintDocument({ profile, projects, reflection }) {
             </div>
           )}
 
-          {p.id === 'bai-02' && (
+          {p.id === 'bai-03' && (
             <div className="mt-3 space-y-3 text-xs">
               <div className="print-avoid-break border border-[#E5DDD3] p-3">
                 <p className="font-mono text-[9pt] font-bold text-[#776250]">
@@ -169,7 +169,7 @@ export default function PrintDocument({ profile, projects, reflection }) {
             </div>
           )}
 
-          {p.id === 'bai-03' && (
+          {p.id === 'bai-02' && (
             <div className="mt-3 space-y-2.5 text-xs">
               {p.interactiveData.tasks.map((t) => (
                 <div key={t.id} className="space-y-2">

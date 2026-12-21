@@ -232,12 +232,227 @@ export const projects = [
   },
 
   // ==========================================================================
-  // BÀI 02 — MỤC 2.4: TÌM KIẾM & ĐÁNH GIÁ THÔNG TIN HỌC THUẬT
+  // BÀI 02 — MỤC 2.4: VIẾT PROMPT HIỆU QUẢ CHO TÁC VỤ HỌC TẬP
   // ==========================================================================
   {
     id: 'bai-02',
     number: '02',
     sectionCode: 'MỤC 2.4',
+    shortTitle: 'Prompt Engineering học tập',
+    title: 'Thiết kế, thử nghiệm và phân tích cơ chế LLM qua 3 tác vụ Prompt Engineering',
+    oneLineSummary:
+      'So sánh trực quan Prompt Cơ bản → Cải tiến → Nâng cao trên 3 tác vụ học tập (Tóm tắt, Giải thích OOP, Câu hỏi ôn tập Bloom) và lý giải cơ chế hoạt động của LLM.',
+    competency: 'Tương tác hiệu quả với Trí tuệ nhân tạo',
+    tools: ['ChatGPT', 'Role Prompting', 'Chain-of-Thought', 'Few-Shot Examples', 'Thang tư duy Bloom'],
+    objective:
+      'Thử nghiệm cải tiến câu lệnh qua 3 cấp độ trên 3 tác vụ học tập điển hình của sinh viên đại học, đánh giá định tính chất lượng đầu ra và phân tích bản chất cơ chế dự đoán token/ngữ cảnh của Mô hình Ngôn ngữ Lớn (LLM).',
+    processSteps: [
+      {
+        step: '01',
+        title: 'Thiết kế 3 tác vụ thực nghiệm đa lĩnh vực',
+        detail: 'Chọn 3 bài toán học thuật tiêu biểu: (1) Tóm tắt tài liệu Khoa học Môi trường, (2) Giải thích khái niệm phức tạp OOP, (3) Tạo bộ câu hỏi ôn tập Kinh tế học vĩ mô.',
+      },
+      {
+        step: '02',
+        title: 'Nâng cấp Prompt theo cấu trúc kỹ thuật 6 thành phần',
+        detail: 'Chuyển hóa từ câu lệnh 1 dòng mơ hồ sang Prompt Nâng cao hội tụ: Role, Context, Task, Constraints, Format và Few-Shot / Chain-of-Thought.',
+      },
+      {
+        step: '03',
+        title: 'Chạy thực nghiệm & đối chiếu phản hồi AI',
+        detail: 'Ghi nhận sự khác biệt rõ rệt về cấu trúc, giọng điệu sư phạm, độ chính xác và khả năng phục vụ tự học giữa 3 phiên bản.',
+      },
+      {
+        step: '04',
+        title: 'Khái quát cơ chế LLM & 6 Nguyên tắc vàng',
+        detail: 'Lý giải bằng cơ chế toán học – ngữ nghĩa (Ambiguity Reduction, Attention Steering, Latent Space Conditioning) và đúc kết 6 nguyên tắc viết prompt cho sinh viên.',
+      },
+    ],
+    deepAnalysis: {
+      title: 'Lý giải cơ chế hoạt động của LLM: Vì sao Prompt Nâng cao tạo đầu ra vượt trội?',
+      mechanisms: [
+        {
+          code: 'M1',
+          name: 'Giảm thiểu độ mơ hồ',
+          explanation:
+            'LLM dự đoán chuỗi từ tiếp theo dựa trên phân phối xác suất điều kiện P(w_t | context). Khi prompt quá ngắn và chung chung, phân phối xác suất bị dàn trải, buộc mô hình chọn phương án "trung bình an toàn" — tức câu trả lời bề nổi, dàn trải. Prompt nâng cao thu hẹp không gian tìm kiếm đúng vào vùng tri thức mục tiêu.',
+        },
+        {
+          code: 'M2',
+          name: 'Định hướng không gian biểu diễn qua Role Prompting',
+          explanation:
+            'Gán vai cụ thể ("Giáo sư Khoa học Môi trường", "Chuyên gia đào tạo lập trình") đóng vai trò như một vector điều kiện kích hoạt đúng văn phong, thuật ngữ chuẩn và mức độ chiều sâu tương ứng với dữ liệu học thuật mà mô hình đã học.',
+        },
+        {
+          code: 'M3',
+          name: 'Phân rã suy luận bằng Chain-of-Thought (CoT)',
+          explanation:
+            'Yêu cầu AI suy luận từng bước (Bước 1 → Bước 4) giúp tạo ra các token trung gian làm bộ nhớ đệm lập luận, ngăn mô hình nhảy cóc tới kết luận hời hợt và đảm bảo nhịp dẫn dắt sư phạm từ trực quan đến trừu tượng.',
+        },
+        {
+          code: 'M4',
+          name: 'Khóa cấu trúc bằng Few-Shot Examples & Constraints',
+          explanation:
+            'Cung cấp 1 mẫu định dạng đầu ra (One-shot / Few-shot) kết hợp ràng buộc định lượng (dưới 50 từ, 5 cấp độ Bloom) khai thác cơ chế học trong ngữ cảnh (In-Context Learning), giúp AI tuân thủ chính xác bố cục mà không cần biên tập lại.',
+        },
+      ],
+      goldenRules: [
+        'Gán vai trò cụ thể ngay câu mở đầu',
+        'Cung cấp ngữ cảnh & đối tượng người đọc',
+        'Chia nhỏ bước suy luận',
+        'Giới hạn hình thức & độ dài đầu ra',
+        'Sử dụng ẩn dụ đời sống & ví dụ mẫu',
+        'Tạo vòng lặp kiểm tra hiểu bài',
+      ],
+    },
+    interactiveData: {
+      tasks: [
+        {
+          id: 'task-1',
+          label: 'Tác vụ 01',
+          topic: 'Tóm tắt tài liệu học thuật',
+          subject: 'Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu',
+          techniques: ['Role Prompting', 'Output Formatting', 'Word-count Constraint'],
+          before: {
+            version: 'Prompt Ban đầu',
+            prompt: '"Tóm tắt bài viết sau giúp tôi: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
+            aiOutput:
+              'Hiệu ứng nhà kính là hiện tượng các khí trong khí quyển giữ nhiệt làm Trái Đất nóng lên. Hiện nay việc đốt nhiều nhiên liệu hóa thạch và chặt phá rừng làm lượng khí thải tăng cao, gây ra biến đổi khí hậu toàn cầu. Nhiệt độ tăng khiến băng tan ở hai cực và thời tiết ngày càng khắc nghiệt hơn. Do đó con người cần bảo vệ môi trường và giảm ô nhiễm để hạn chế các tác động xấu trong tương lai.',
+            evaluation:
+              'Nội dung dàn trải thành một đoạn văn dài, lặp lại câu chữ chung chung, không tách biệt rõ nguyên nhân – hậu quả – giải pháp và không làm nổi bật từ khóa trọng tâm nên khó dùng để ôn tập nhanh.',
+            rating: 'Trung bình · Khó dùng để ôn tập nhanh',
+            score: '5.5 / 10',
+          },
+          intermediate: {
+            version: 'Prompt Cải tiến',
+            prompt:
+              '"Hãy tóm tắt bài đọc sau trong khoảng 200–300 từ. Chia bản tóm tắt thành 3 phần: (1) Ý chính, (2) Các luận điểm hỗ trợ/nguyên nhân, và (3) Kết luận/Giải pháp. Bài đọc: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
+            aiOutput:
+              '1. Ý chính:\nHiệu ứng nhà kính gia tăng do hoạt động của con người là nguyên nhân trực tiếp thúc đẩy biến đổi khí hậu toàn cầu, ảnh hưởng sâu rộng đến hệ sinh thái và đời sống.\n\n2. Nguyên nhân & luận điểm hỗ trợ:\n- Khí CO₂ và CH₄ tăng mạnh từ quá trình đốt than đá, dầu mỏ, khí đốt tự nhiên.\n- Phá rừng và đô thị hóa làm suy giảm khả năng hấp thụ carbon tự nhiên.\n- Hệ quả rõ rệt gồm nhiệt độ trung bình tăng, băng tan, nước biển dâng và thiên tai cực đoan.\n\n3. Kết luận & Giải pháp:\nCần giảm phát thải khí nhà kính, ưu tiên năng lượng tái tạo và nâng cao ý thức tiết kiệm năng lượng để phát triển bền vững.',
+            evaluation:
+              'Bố cục 3 phần rõ ràng, thông tin cô đọng và dễ đọc hơn hẳn bản cơ bản; tuy nhiên giọng điệu còn mang tính khái quát, chưa phân hóa cho sinh viên năm nhất và chưa có từ khóa hay đoạn tóm tắt siêu ngắn để ôn thi.',
+            rating: 'Tốt · Đáp ứng chuẩn tóm tắt cơ bản',
+            score: '7.8 / 10',
+          },
+          after: {
+            version: 'Prompt Nâng cao',
+            prompt:
+              '"Bạn là một giáo sư chuyên ngành Khoa học Môi trường. Hãy đọc và tóm tắt bài nghiên cứu dưới đây cho sinh viên đại học năm nhất.\nYêu cầu:\n1. Trích xuất 3–5 từ khóa quan trọng nhất.\n2. Trình bày nội dung chính dạng bullet points, chia rõ: Nguyên nhân, Hậu quả, Giải pháp.\n3. Viết một đoạn tóm tắt siêu ngắn (dưới 50 từ) để ôn tập nhanh trước kỳ thi.\nBài đọc: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
+            aiOutput:
+              '• Từ khóa trọng tâm: Hiệu ứng nhà kính, Khí nhà kính (CO₂, CH₄), Bức xạ hồng ngoại, Biến đổi khí hậu, Phát thải ròng bằng 0 (Net Zero).\n\n• Nguyên nhân:\n- Đốt nhiên liệu hóa thạch trong giao thông và sản xuất công nghiệp.\n- Phá rừng quy mô lớn làm giảm khả năng hấp thụ CO₂ của sinh quyển.\n- Nông nghiệp và chất thải sinh hoạt giải phóng lượng lớn khí mêtan (CH₄).\n\n• Hậu quả:\n- Nhiệt độ trung bình toàn cầu tăng, phá vỡ cân bằng sinh thái.\n- Băng hai cực tan nhanh kéo theo nước biển dâng, đe dọa vùng ven biển.\n- Gia tăng thời tiết cực đoan (hạn hán, bão lũ), ảnh hưởng an ninh lương thực.\n\n• Giải pháp:\n- Chuyển dịch sang năng lượng tái tạo (mặt trời, gió), nâng cao hiệu suất năng lượng.\n- Phục hồi rừng tự nhiên và đẩy mạnh kinh tế tuần hoàn.\n- Thay đổi thói quen tiêu dùng bền vững ở cấp độ cá nhân và cộng đồng.\n\n• Tóm tắt ôn thi nhanh (42 từ):\nHiệu ứng nhà kính xảy ra khi khí CO₂, CH₄ giữ nhiệt trong khí quyển, khiến Trái Đất nóng lên do đốt nhiên liệu hóa thạch và phá rừng. Hậu quả là băng tan, thời tiết cực đoan; cần giảm phát thải và chuyển sang năng lượng sạch.',
+            evaluation:
+              'Phản hồi chuẩn giọng điệu sư phạm, dễ tiếp thu với sinh viên năm nhất, phân loại nguyên nhân – hậu quả – giải pháp mạch lạc, trích xuất đúng 5 từ khóa và có ngay thẻ tóm tắt 42 từ tối ưu cho ôn tập trước kỳ thi.',
+            rating: 'Xuất sắc · Sẵn sàng học & ôn thi ngay',
+            score: '9.8 / 10',
+          },
+        },
+        {
+          id: 'task-2',
+          label: 'Tác vụ 02',
+          topic: 'Giải thích khái niệm phức tạp',
+          subject: 'Lập trình hướng đối tượng (Object-Oriented Programming – OOP)',
+          techniques: ['Role Prompting', 'Real-world Analogy', 'Chain-of-Thought', 'Interactive Quiz'],
+          before: {
+            version: 'Prompt Ban đầu',
+            prompt: '"Giải thích khái niệm Lập trình hướng đối tượng (OOP) là gì."',
+            aiOutput:
+              'Lập trình hướng đối tượng (OOP) là một mô hình lập trình dựa trên khái niệm "đối tượng", trong đó mỗi đối tượng chứa dữ liệu dưới dạng thuộc tính (attributes) và hành vi dưới dạng phương thức (methods). Các đối tượng được khởi tạo từ lớp (class). OOP gồm 4 đặc tính cơ bản là đóng gói (encapsulation), kế thừa (inheritance), đa hình (polymorphism) và trừu tượng (abstraction) giúp tổ chức mã nguồn theo hướng mô-đun hóa và tăng khả năng tái sử dụng.',
+            evaluation:
+              'Định nghĩa mang tính lý thuyết khô khan, dồn nhiều thuật ngữ chuyên ngành cùng lúc khiến người mới bắt đầu (đặc biệt sinh viên ngoài khối CNTT) rất khó hình dung bản chất.',
+            rating: 'Yếu / Trung bình · Quá trừu tượng với người mới',
+            score: '5.0 / 10',
+          },
+          intermediate: {
+            version: 'Prompt Cải tiến',
+            prompt:
+              '"Hãy giải thích Lập trình hướng đối tượng (OOP) cho người mới bắt đầu học CNTT. Trình bày rõ 4 tính chất cốt lõi (Đóng gói, Kế thừa, Đa hình, Trừu tượng) và đưa ra ví dụ minh họa bằng code Python đơn giản."',
+            aiOutput:
+              '4 tính chất cốt lõi của OOP:\n1. Đóng gói: Gom dữ liệu và phương thức liên quan vào cùng một lớp, giới hạn truy cập trực tiếp từ bên ngoài.\n2. Kế thừa: Lớp con thừa hưởng thuộc tính và phương thức của lớp cha để tái sử dụng mã.\n3. Đa hình: Cùng một tên phương thức nhưng có hành vi khác nhau tùy thuộc vào đối tượng gọi nó.\n4. Trừu tượng: Ẩn chi tiết cài đặt phức tạp, chỉ hiển thị giao diện cần thiết cho người dùng.\n\nVí dụ Python:\nclass SinhVien:\n    def __init__(self, ten, msv):\n        self.ten = ten\n        self.msv = msv\n    def gioi_thieu(self):\n        return f"Tôi là {self.ten}, MSV: {self.msv}"',
+            evaluation:
+              'Đã hệ thống hóa đủ 4 tính chất cốt lõi và có mã nguồn Python minh họa, phù hợp với người đã biết lập trình cơ bản nhưng vẫn còn hơi hàn lâm với học sinh cấp 3 chưa từng viết code.',
+            rating: 'Tốt · Phù hợp người có nền tảng CNTT',
+            score: '7.6 / 10',
+          },
+          after: {
+            version: 'Prompt Nâng cao',
+            prompt:
+              '"Hãy đóng vai một chuyên gia đào tạo lập trình tài năng. Mục tiêu của bạn là giải thích khái niệm Lập trình hướng đối tượng (OOP) cho học sinh cấp 3 chưa từng lập trình.\nHãy suy luận theo 4 bước:\n- Bước 1: Dùng ví dụ thực tế (bản thiết kế ngôi nhà / sản xuất ô tô) mô tả Class và Object.\n- Bước 2: Giải thích 4 tính chất (Đóng gói, Kế thừa, Đa hình, Trừu tượng) qua chính ví dụ Bước 1.\n- Bước 3: Nêu ngắn gọn lý do lập trình viên cần OOP.\n- Bước 4: Đưa ra 1 câu hỏi trắc nghiệm kiểm tra mức độ hiểu bài."',
+            aiOutput:
+              'Bước 1 — Bản vẽ & Ngôi nhà:\nHãy tưởng tượng Class là “bản thiết kế ngôi nhà” (quy định số phòng, vị trí cửa, màu sơn), còn Object là từng “ngôi nhà thực tế” được xây từ bản vẽ đó. Từ 1 bản vẽ, ta có thể xây hàng chục ngôi nhà khác nhau.\n\nBước 2 — 4 tính chất qua ví dụ ngôi nhà:\n- Đóng gói: Hệ thống dây điện được đi âm tường gọn gàng, chỉ để lộ công tắc an toàn bên ngoài.\n- Kế thừa: Mẫu “Biệt thự” kế thừa cấu trúc cơ bản của “Nhà ở” (mái, phòng, cửa) và chỉ bổ sung thêm sân vườn.\n- Đa hình: Cùng một hành động “mở cửa”, nhưng cửa gỗ thì đẩy vào còn cửa cuốn thì bấm điều khiển từ xa.\n- Trừu tượng: Bạn chỉ cần bật công tắc là đèn sáng mà không cần hiểu chi tiết dòng điện chạy thế nào bên trong.\n\nBước 3 — Vì sao cần OOP:\nGiúp chia nhỏ phần mềm lớn thành các khối độc lập như từng căn phòng trong ngôi nhà, dễ sửa chữa, mở rộng và tái sử dụng thay vì viết một đoạn mã dài rối rắm.\n\nBước 4 — Câu hỏi kiểm tra nhanh:\nNếu “Bản thiết kế xe đạp” là Class thì chiếc xe đạp màu xanh bạn đang đi thuộc khái niệm nào?\nA. Class   B. Object   C. Phương thức',
+            evaluation:
+              'Dẫn dắt trực quan từ hình ảnh đời sống quen thuộc sang bản chất kỹ thuật, giữ xuyên suốt một ẩn dụ thống nhất cho cả 4 tính chất và tạo tương tác tự kiểm tra hiểu bài ở cuối.',
+            rating: 'Xuất sắc · Hiểu sâu bản chất từ lần đọc đầu',
+            score: '9.8 / 10',
+          },
+        },
+        {
+          id: 'task-3',
+          label: 'Tác vụ 03',
+          topic: 'Tạo bộ câu hỏi ôn tập phân hóa',
+          subject: 'Thâm hụt ngân sách và Nợ công (Kinh tế học vĩ mô)',
+          techniques: ['Role Prompting', 'Bloom’s Taxonomy', 'Few-Shot Example', 'Distractor Constraint'],
+          before: {
+            version: 'Prompt Ban đầu',
+            prompt: '"Tạo cho tôi 5 câu hỏi ôn tập về chủ đề Thâm hụt ngân sách và Nợ công."',
+            aiOutput:
+              '1. Thâm hụt ngân sách là gì?\n2. Nợ công là gì?\n3. Kể tên các nguồn thu chính của ngân sách nhà nước.\n4. Khi nào thì xảy ra tình trạng thâm hụt ngân sách?\n5. Nợ công có những tác động gì đối với nền kinh tế?',
+            evaluation:
+              'Câu hỏi quá đơn giản, chỉ dừng ở mức nhớ định nghĩa bề mặt, không có phương án trắc nghiệm, thiếu đáp án và chưa đủ chiều sâu để ôn thi đại học.',
+            rating: 'Yếu · Chưa đủ chiều sâu để ôn thi đại học',
+            score: '4.5 / 10',
+          },
+          intermediate: {
+            version: 'Prompt Cải tiến',
+            prompt:
+              '"Hãy tạo 5 câu hỏi trắc nghiệm (4 lựa chọn A, B, C, D) và 2 câu hỏi tự luận về chủ đề Thâm hụt ngân sách và Nợ công trong Kinh tế học vĩ mô. Đính kèm đáp án ở cuối."',
+            aiOutput:
+              'Trắc nghiệm (trích minh họa):\nCâu 1: Thâm hụt ngân sách xảy ra khi nào?\nA. Thu > Chi   B. Chi > Thu   C. Thu = Chi   D. Xuất khẩu < Nhập khẩu\nCâu 2: Kênh tài trợ thâm hụt ngân sách phổ biến của Chính phủ là?\nA. Tăng thuế tiêu dùng ngay lập tức   B. Cắt giảm toàn bộ chi tiêu   C. Phát hành trái phiếu chính phủ   D. Đóng cửa thị trường vốn\n...\nTự luận:\n1. Phân biệt thâm hụt ngân sách và nợ công.\n2. Nêu nguyên nhân khiến nợ công gia tăng.\n\nĐáp án trắc nghiệm: 1-B, 2-C, 3-A, 4-D, 5-B.',
+            evaluation:
+              'Đã đa dạng dạng câu hỏi và có đáp án đối chiếu ở cuối, đáp ứng mức tự kiểm tra cơ bản nhưng chưa phân hóa bậc tư duy và thiếu lời giải thích cơ sở kinh tế.',
+            rating: 'Khá · Đạt mức tự kiểm tra cơ bản',
+            score: '7.5 / 10',
+          },
+          after: {
+            version: 'Prompt Nâng cao',
+            prompt:
+              '"Bạn là một giảng viên Kinh tế học vĩ mô tại Đại học. Hãy tạo 5 câu trắc nghiệm theo 5 cấp độ tư duy Bloom (Nhớ, Hiểu, Áp dụng, Phân tích, Đánh giá) về chủ đề Thâm hụt ngân sách và Nợ công.\nMẫu định dạng (Few-Shot):\nCâu 1 [Cấp độ: Nhớ]: [Nội dung]\nA. ... B. ... C. ... D. ...\nĐáp án đúng: [Ký tự] | Giải thích: [Trích dẫn nguyên lý kinh tế liên quan]\nYêu cầu: Phương án nhiễu có tính logic để thử thách người học."',
+            aiOutput:
+              'Câu 1 [Cấp độ: Nhớ]: Thâm hụt ngân sách cơ cấu là gì?\nA. Thâm hụt phát sinh khi sản lượng thực tế ở mức tiềm năng   B. Thâm hụt do suy thoái kinh tế ngắn hạn   C. Tổng nợ nước ngoài cộng dồn   D. Chênh lệch cán cân thương mại\nĐáp án đúng: A | Giải thích: Khác với thâm hụt chu kỳ (do suy thoái), thâm hụt cơ cấu phản ánh chính sách tài khóa dài hạn ngay cả khi nền kinh tế toàn dụng nhân công.\n\nCâu 2 [Cấp độ: Áp dụng]: Nếu Chính phủ tăng vay nợ nội địa để bù đắp thâm hụt trong điều kiện tiết kiệm tư nhân không đổi, hiện tượng nào dễ xảy ra?\nA. Lãi suất thực giảm, đầu tư tư nhân tăng   B. Lãi suất thực tăng, đầu tư tư nhân giảm   C. Cung tiền tự động tăng gấp đôi   D. Tỷ giá hối đoái cố định vĩnh viễn\nĐáp án đúng: B | Giải thích: Theo hiệu ứng lấn át (Crowding-out Effect), việc Chính phủ vay nhiều làm giảm cung vốn khả dụng, đẩy lãi suất lên và thu hẹp đầu tư tư nhân.\n\nCâu 3 [Cấp độ: Phân tích & Đánh giá]: Vì sao gánh nặng nợ công bằng nội tệ dài hạn lại phụ thuộc nhiều vào mối quan hệ giữa lãi suất thực (r) và tốc độ tăng trưởng GDP (g)?\nA. Khi r < g, tỷ lệ nợ/GDP có xu hướng tự thu hẹp nếu ngân sách cơ bản cân bằng   B. Khi r > g, nợ công sẽ tự động biến mất   C. Tăng trưởng GDP không ảnh hưởng tới khả năng trả nợ   D. Lãi suất chỉ tác động đến thuế nhập khẩu\nĐáp án đúng: A | Giải thích: Dựa trên phương trình động thái nợ công, nếu tăng trưởng kinh tế (g) vượt chi phí lãi vay (r), mẫu số GDP mở rộng nhanh hơn lãi vay tích lũy giúp duy trì bền vững tài khóa.',
+            evaluation:
+              'Tuân thủ chính xác 100% mẫu định dạng Few-Shot, phân hóa rõ từ cấp độ Nhớ đến Đánh giá theo thang Bloom, các phương án nhiễu có tính phân loại cao và mỗi đáp án đều kèm giải thích gắn nguyên lý kinh tế vĩ mô.',
+            rating: 'Xuất sắc · Chuẩn đề cương ôn thi chuyên sâu',
+            score: '10 / 10',
+          },
+        },
+      ],
+    },
+    originalFile: {
+      label: 'Bài tập 02 — Báo cáo Viết Prompt hiệu quả cho tác vụ học tập',
+      fileName: 'Bai03_VietPromptHieuQua.docx',
+      url: './baitap/Bai03_VietPromptHieuQua.docx',
+      format: 'DOCX',
+    },
+    evidence: [
+      {
+        src: './evidence/bai03/image2.png',
+        title: 'Thực nghiệm ChatGPT — Role Prompting (Tác vụ 01)',
+        caption: 'Ảnh chụp thực tế quá trình áp dụng vai trò Giáo sư Khoa học Môi trường để cấu trúc bản tóm tắt 8 phần mạch lạc.',
+      },
+      {
+        src: './evidence/bai03/image1.png',
+        title: 'Thực nghiệm ChatGPT — Giải thích khái niệm OOP (Tác vụ 02)',
+        caption: 'Ảnh chụp phản hồi thực tế khi thử nghiệm prompt giải thích Lập trình hướng đối tượng trên ChatGPT.',
+      },
+    ],
+  },
+
+  // ==========================================================================
+  // BÀI 03 — MỤC 3.4: TÌM KIẾM & ĐÁNH GIÁ THÔNG TIN HỌC THUẬT
+  // ==========================================================================
+  {
+    id: 'bai-03',
+    number: '03',
+    sectionCode: 'MỤC 3.4',
     shortTitle: 'Tìm kiếm & đánh giá học thuật',
     title: 'Chiến lược tìm kiếm nâng cao và thẩm định 10 nguồn học thuật về AI trong dạy học Ngữ văn THPT',
     oneLineSummary:
@@ -435,227 +650,12 @@ export const projects = [
       ],
     },
     originalFile: {
-      label: 'Bài tập 02 — Báo cáo Tìm kiếm & đánh giá thông tin học thuật',
+      label: 'Bài tập 03 — Báo cáo Tìm kiếm & đánh giá thông tin học thuật',
       fileName: 'Bai02_TimKiemVaDanhGiaThongTinHocThuat.docx',
       url: './baitap/Bai02_TimKiemVaDanhGiaThongTinHocThuat.docx',
       format: 'DOCX',
     },
     evidence: [],
-  },
-
-  // ==========================================================================
-  // BÀI 03 — MỤC 3.4: VIẾT PROMPT HIỆU QUẢ CHO TÁC VỤ HỌC TẬP
-  // ==========================================================================
-  {
-    id: 'bai-03',
-    number: '03',
-    sectionCode: 'MỤC 3.4',
-    shortTitle: 'Prompt Engineering học tập',
-    title: 'Thiết kế, thử nghiệm và phân tích cơ chế LLM qua 3 tác vụ Prompt Engineering',
-    oneLineSummary:
-      'So sánh trực quan Prompt Cơ bản → Cải tiến → Nâng cao trên 3 tác vụ học tập (Tóm tắt, Giải thích OOP, Câu hỏi ôn tập Bloom) và lý giải cơ chế hoạt động của LLM.',
-    competency: 'Tương tác hiệu quả với Trí tuệ nhân tạo',
-    tools: ['ChatGPT', 'Role Prompting', 'Chain-of-Thought', 'Few-Shot Examples', 'Thang tư duy Bloom'],
-    objective:
-      'Thử nghiệm cải tiến câu lệnh qua 3 cấp độ trên 3 tác vụ học tập điển hình của sinh viên đại học, đánh giá định tính chất lượng đầu ra và phân tích bản chất cơ chế dự đoán token/ngữ cảnh của Mô hình Ngôn ngữ Lớn (LLM).',
-    processSteps: [
-      {
-        step: '01',
-        title: 'Thiết kế 3 tác vụ thực nghiệm đa lĩnh vực',
-        detail: 'Chọn 3 bài toán học thuật tiêu biểu: (1) Tóm tắt tài liệu Khoa học Môi trường, (2) Giải thích khái niệm phức tạp OOP, (3) Tạo bộ câu hỏi ôn tập Kinh tế học vĩ mô.',
-      },
-      {
-        step: '02',
-        title: 'Nâng cấp Prompt theo cấu trúc kỹ thuật 6 thành phần',
-        detail: 'Chuyển hóa từ câu lệnh 1 dòng mơ hồ sang Prompt Nâng cao hội tụ: Role, Context, Task, Constraints, Format và Few-Shot / Chain-of-Thought.',
-      },
-      {
-        step: '03',
-        title: 'Chạy thực nghiệm & đối chiếu phản hồi AI',
-        detail: 'Ghi nhận sự khác biệt rõ rệt về cấu trúc, giọng điệu sư phạm, độ chính xác và khả năng phục vụ tự học giữa 3 phiên bản.',
-      },
-      {
-        step: '04',
-        title: 'Khái quát cơ chế LLM & 6 Nguyên tắc vàng',
-        detail: 'Lý giải bằng cơ chế toán học – ngữ nghĩa (Ambiguity Reduction, Attention Steering, Latent Space Conditioning) và đúc kết 6 nguyên tắc viết prompt cho sinh viên.',
-      },
-    ],
-    deepAnalysis: {
-      title: 'Lý giải cơ chế hoạt động của LLM: Vì sao Prompt Nâng cao tạo đầu ra vượt trội?',
-      mechanisms: [
-        {
-          code: 'M1',
-          name: 'Giảm thiểu độ mơ hồ',
-          explanation:
-            'LLM dự đoán chuỗi từ tiếp theo dựa trên phân phối xác suất điều kiện P(w_t | context). Khi prompt quá ngắn và chung chung, phân phối xác suất bị dàn trải, buộc mô hình chọn phương án "trung bình an toàn" — tức câu trả lời bề nổi, dàn trải. Prompt nâng cao thu hẹp không gian tìm kiếm đúng vào vùng tri thức mục tiêu.',
-        },
-        {
-          code: 'M2',
-          name: 'Định hướng không gian biểu diễn qua Role Prompting',
-          explanation:
-            'Gán vai cụ thể ("Giáo sư Khoa học Môi trường", "Chuyên gia đào tạo lập trình") đóng vai trò như một vector điều kiện kích hoạt đúng văn phong, thuật ngữ chuẩn và mức độ chiều sâu tương ứng với dữ liệu học thuật mà mô hình đã học.',
-        },
-        {
-          code: 'M3',
-          name: 'Phân rã suy luận bằng Chain-of-Thought (CoT)',
-          explanation:
-            'Yêu cầu AI suy luận từng bước (Bước 1 → Bước 4) giúp tạo ra các token trung gian làm bộ nhớ đệm lập luận, ngăn mô hình nhảy cóc tới kết luận hời hợt và đảm bảo nhịp dẫn dắt sư phạm từ trực quan đến trừu tượng.',
-        },
-        {
-          code: 'M4',
-          name: 'Khóa cấu trúc bằng Few-Shot Examples & Constraints',
-          explanation:
-            'Cung cấp 1 mẫu định dạng đầu ra (One-shot / Few-shot) kết hợp ràng buộc định lượng (dưới 50 từ, 5 cấp độ Bloom) khai thác cơ chế học trong ngữ cảnh (In-Context Learning), giúp AI tuân thủ chính xác bố cục mà không cần biên tập lại.',
-        },
-      ],
-      goldenRules: [
-        'Gán vai trò cụ thể ngay câu mở đầu',
-        'Cung cấp ngữ cảnh & đối tượng người đọc',
-        'Chia nhỏ bước suy luận',
-        'Giới hạn hình thức & độ dài đầu ra',
-        'Sử dụng ẩn dụ đời sống & ví dụ mẫu',
-        'Tạo vòng lặp kiểm tra hiểu bài',
-      ],
-    },
-    interactiveData: {
-      tasks: [
-        {
-          id: 'task-1',
-          label: 'Tác vụ 01',
-          topic: 'Tóm tắt tài liệu học thuật',
-          subject: 'Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu',
-          techniques: ['Role Prompting', 'Output Formatting', 'Word-count Constraint'],
-          before: {
-            version: 'Prompt Ban đầu',
-            prompt: '"Tóm tắt bài viết sau giúp tôi: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
-            aiOutput:
-              'Hiệu ứng nhà kính là hiện tượng các khí trong khí quyển giữ nhiệt làm Trái Đất nóng lên. Hiện nay việc đốt nhiều nhiên liệu hóa thạch và chặt phá rừng làm lượng khí thải tăng cao, gây ra biến đổi khí hậu toàn cầu. Nhiệt độ tăng khiến băng tan ở hai cực và thời tiết ngày càng khắc nghiệt hơn. Do đó con người cần bảo vệ môi trường và giảm ô nhiễm để hạn chế các tác động xấu trong tương lai.',
-            evaluation:
-              'Nội dung dàn trải thành một đoạn văn dài, lặp lại câu chữ chung chung, không tách biệt rõ nguyên nhân – hậu quả – giải pháp và không làm nổi bật từ khóa trọng tâm nên khó dùng để ôn tập nhanh.',
-            rating: 'Trung bình · Khó dùng để ôn tập nhanh',
-            score: '5.5 / 10',
-          },
-          intermediate: {
-            version: 'Prompt Cải tiến',
-            prompt:
-              '"Hãy tóm tắt bài đọc sau trong khoảng 200–300 từ. Chia bản tóm tắt thành 3 phần: (1) Ý chính, (2) Các luận điểm hỗ trợ/nguyên nhân, và (3) Kết luận/Giải pháp. Bài đọc: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
-            aiOutput:
-              '1. Ý chính:\nHiệu ứng nhà kính gia tăng do hoạt động của con người là nguyên nhân trực tiếp thúc đẩy biến đổi khí hậu toàn cầu, ảnh hưởng sâu rộng đến hệ sinh thái và đời sống.\n\n2. Nguyên nhân & luận điểm hỗ trợ:\n- Khí CO₂ và CH₄ tăng mạnh từ quá trình đốt than đá, dầu mỏ, khí đốt tự nhiên.\n- Phá rừng và đô thị hóa làm suy giảm khả năng hấp thụ carbon tự nhiên.\n- Hệ quả rõ rệt gồm nhiệt độ trung bình tăng, băng tan, nước biển dâng và thiên tai cực đoan.\n\n3. Kết luận & Giải pháp:\nCần giảm phát thải khí nhà kính, ưu tiên năng lượng tái tạo và nâng cao ý thức tiết kiệm năng lượng để phát triển bền vững.',
-            evaluation:
-              'Bố cục 3 phần rõ ràng, thông tin cô đọng và dễ đọc hơn hẳn bản cơ bản; tuy nhiên giọng điệu còn mang tính khái quát, chưa phân hóa cho sinh viên năm nhất và chưa có từ khóa hay đoạn tóm tắt siêu ngắn để ôn thi.',
-            rating: 'Tốt · Đáp ứng chuẩn tóm tắt cơ bản',
-            score: '7.8 / 10',
-          },
-          after: {
-            version: 'Prompt Nâng cao',
-            prompt:
-              '"Bạn là một giáo sư chuyên ngành Khoa học Môi trường. Hãy đọc và tóm tắt bài nghiên cứu dưới đây cho sinh viên đại học năm nhất.\nYêu cầu:\n1. Trích xuất 3–5 từ khóa quan trọng nhất.\n2. Trình bày nội dung chính dạng bullet points, chia rõ: Nguyên nhân, Hậu quả, Giải pháp.\n3. Viết một đoạn tóm tắt siêu ngắn (dưới 50 từ) để ôn tập nhanh trước kỳ thi.\nBài đọc: Hiệu ứng nhà kính và Biến đổi khí hậu toàn cầu"',
-            aiOutput:
-              '• Từ khóa trọng tâm: Hiệu ứng nhà kính, Khí nhà kính (CO₂, CH₄), Bức xạ hồng ngoại, Biến đổi khí hậu, Phát thải ròng bằng 0 (Net Zero).\n\n• Nguyên nhân:\n- Đốt nhiên liệu hóa thạch trong giao thông và sản xuất công nghiệp.\n- Phá rừng quy mô lớn làm giảm khả năng hấp thụ CO₂ của sinh quyển.\n- Nông nghiệp và chất thải sinh hoạt giải phóng lượng lớn khí mêtan (CH₄).\n\n• Hậu quả:\n- Nhiệt độ trung bình toàn cầu tăng, phá vỡ cân bằng sinh thái.\n- Băng hai cực tan nhanh kéo theo nước biển dâng, đe dọa vùng ven biển.\n- Gia tăng thời tiết cực đoan (hạn hán, bão lũ), ảnh hưởng an ninh lương thực.\n\n• Giải pháp:\n- Chuyển dịch sang năng lượng tái tạo (mặt trời, gió), nâng cao hiệu suất năng lượng.\n- Phục hồi rừng tự nhiên và đẩy mạnh kinh tế tuần hoàn.\n- Thay đổi thói quen tiêu dùng bền vững ở cấp độ cá nhân và cộng đồng.\n\n• Tóm tắt ôn thi nhanh (42 từ):\nHiệu ứng nhà kính xảy ra khi khí CO₂, CH₄ giữ nhiệt trong khí quyển, khiến Trái Đất nóng lên do đốt nhiên liệu hóa thạch và phá rừng. Hậu quả là băng tan, thời tiết cực đoan; cần giảm phát thải và chuyển sang năng lượng sạch.',
-            evaluation:
-              'Phản hồi chuẩn giọng điệu sư phạm, dễ tiếp thu với sinh viên năm nhất, phân loại nguyên nhân – hậu quả – giải pháp mạch lạc, trích xuất đúng 5 từ khóa và có ngay thẻ tóm tắt 42 từ tối ưu cho ôn tập trước kỳ thi.',
-            rating: 'Xuất sắc · Sẵn sàng học & ôn thi ngay',
-            score: '9.8 / 10',
-          },
-        },
-        {
-          id: 'task-2',
-          label: 'Tác vụ 02',
-          topic: 'Giải thích khái niệm phức tạp',
-          subject: 'Lập trình hướng đối tượng (Object-Oriented Programming – OOP)',
-          techniques: ['Role Prompting', 'Real-world Analogy', 'Chain-of-Thought', 'Interactive Quiz'],
-          before: {
-            version: 'Prompt Ban đầu',
-            prompt: '"Giải thích khái niệm Lập trình hướng đối tượng (OOP) là gì."',
-            aiOutput:
-              'Lập trình hướng đối tượng (OOP) là một mô hình lập trình dựa trên khái niệm "đối tượng", trong đó mỗi đối tượng chứa dữ liệu dưới dạng thuộc tính (attributes) và hành vi dưới dạng phương thức (methods). Các đối tượng được khởi tạo từ lớp (class). OOP gồm 4 đặc tính cơ bản là đóng gói (encapsulation), kế thừa (inheritance), đa hình (polymorphism) và trừu tượng (abstraction) giúp tổ chức mã nguồn theo hướng mô-đun hóa và tăng khả năng tái sử dụng.',
-            evaluation:
-              'Định nghĩa mang tính lý thuyết khô khan, dồn nhiều thuật ngữ chuyên ngành cùng lúc khiến người mới bắt đầu (đặc biệt sinh viên ngoài khối CNTT) rất khó hình dung bản chất.',
-            rating: 'Yếu / Trung bình · Quá trừu tượng với người mới',
-            score: '5.0 / 10',
-          },
-          intermediate: {
-            version: 'Prompt Cải tiến',
-            prompt:
-              '"Hãy giải thích Lập trình hướng đối tượng (OOP) cho người mới bắt đầu học CNTT. Trình bày rõ 4 tính chất cốt lõi (Đóng gói, Kế thừa, Đa hình, Trừu tượng) và đưa ra ví dụ minh họa bằng code Python đơn giản."',
-            aiOutput:
-              '4 tính chất cốt lõi của OOP:\n1. Đóng gói: Gom dữ liệu và phương thức liên quan vào cùng một lớp, giới hạn truy cập trực tiếp từ bên ngoài.\n2. Kế thừa: Lớp con thừa hưởng thuộc tính và phương thức của lớp cha để tái sử dụng mã.\n3. Đa hình: Cùng một tên phương thức nhưng có hành vi khác nhau tùy thuộc vào đối tượng gọi nó.\n4. Trừu tượng: Ẩn chi tiết cài đặt phức tạp, chỉ hiển thị giao diện cần thiết cho người dùng.\n\nVí dụ Python:\nclass SinhVien:\n    def __init__(self, ten, msv):\n        self.ten = ten\n        self.msv = msv\n    def gioi_thieu(self):\n        return f"Tôi là {self.ten}, MSV: {self.msv}"',
-            evaluation:
-              'Đã hệ thống hóa đủ 4 tính chất cốt lõi và có mã nguồn Python minh họa, phù hợp với người đã biết lập trình cơ bản nhưng vẫn còn hơi hàn lâm với học sinh cấp 3 chưa từng viết code.',
-            rating: 'Tốt · Phù hợp người có nền tảng CNTT',
-            score: '7.6 / 10',
-          },
-          after: {
-            version: 'Prompt Nâng cao',
-            prompt:
-              '"Hãy đóng vai một chuyên gia đào tạo lập trình tài năng. Mục tiêu của bạn là giải thích khái niệm Lập trình hướng đối tượng (OOP) cho học sinh cấp 3 chưa từng lập trình.\nHãy suy luận theo 4 bước:\n- Bước 1: Dùng ví dụ thực tế (bản thiết kế ngôi nhà / sản xuất ô tô) mô tả Class và Object.\n- Bước 2: Giải thích 4 tính chất (Đóng gói, Kế thừa, Đa hình, Trừu tượng) qua chính ví dụ Bước 1.\n- Bước 3: Nêu ngắn gọn lý do lập trình viên cần OOP.\n- Bước 4: Đưa ra 1 câu hỏi trắc nghiệm kiểm tra mức độ hiểu bài."',
-            aiOutput:
-              'Bước 1 — Bản vẽ & Ngôi nhà:\nHãy tưởng tượng Class là “bản thiết kế ngôi nhà” (quy định số phòng, vị trí cửa, màu sơn), còn Object là từng “ngôi nhà thực tế” được xây từ bản vẽ đó. Từ 1 bản vẽ, ta có thể xây hàng chục ngôi nhà khác nhau.\n\nBước 2 — 4 tính chất qua ví dụ ngôi nhà:\n- Đóng gói: Hệ thống dây điện được đi âm tường gọn gàng, chỉ để lộ công tắc an toàn bên ngoài.\n- Kế thừa: Mẫu “Biệt thự” kế thừa cấu trúc cơ bản của “Nhà ở” (mái, phòng, cửa) và chỉ bổ sung thêm sân vườn.\n- Đa hình: Cùng một hành động “mở cửa”, nhưng cửa gỗ thì đẩy vào còn cửa cuốn thì bấm điều khiển từ xa.\n- Trừu tượng: Bạn chỉ cần bật công tắc là đèn sáng mà không cần hiểu chi tiết dòng điện chạy thế nào bên trong.\n\nBước 3 — Vì sao cần OOP:\nGiúp chia nhỏ phần mềm lớn thành các khối độc lập như từng căn phòng trong ngôi nhà, dễ sửa chữa, mở rộng và tái sử dụng thay vì viết một đoạn mã dài rối rắm.\n\nBước 4 — Câu hỏi kiểm tra nhanh:\nNếu “Bản thiết kế xe đạp” là Class thì chiếc xe đạp màu xanh bạn đang đi thuộc khái niệm nào?\nA. Class   B. Object   C. Phương thức',
-            evaluation:
-              'Dẫn dắt trực quan từ hình ảnh đời sống quen thuộc sang bản chất kỹ thuật, giữ xuyên suốt một ẩn dụ thống nhất cho cả 4 tính chất và tạo tương tác tự kiểm tra hiểu bài ở cuối.',
-            rating: 'Xuất sắc · Hiểu sâu bản chất từ lần đọc đầu',
-            score: '9.8 / 10',
-          },
-        },
-        {
-          id: 'task-3',
-          label: 'Tác vụ 03',
-          topic: 'Tạo bộ câu hỏi ôn tập phân hóa',
-          subject: 'Thâm hụt ngân sách và Nợ công (Kinh tế học vĩ mô)',
-          techniques: ['Role Prompting', 'Bloom’s Taxonomy', 'Few-Shot Example', 'Distractor Constraint'],
-          before: {
-            version: 'Prompt Ban đầu',
-            prompt: '"Tạo cho tôi 5 câu hỏi ôn tập về chủ đề Thâm hụt ngân sách và Nợ công."',
-            aiOutput:
-              '1. Thâm hụt ngân sách là gì?\n2. Nợ công là gì?\n3. Kể tên các nguồn thu chính của ngân sách nhà nước.\n4. Khi nào thì xảy ra tình trạng thâm hụt ngân sách?\n5. Nợ công có những tác động gì đối với nền kinh tế?',
-            evaluation:
-              'Câu hỏi quá đơn giản, chỉ dừng ở mức nhớ định nghĩa bề mặt, không có phương án trắc nghiệm, thiếu đáp án và chưa đủ chiều sâu để ôn thi đại học.',
-            rating: 'Yếu · Chưa đủ chiều sâu để ôn thi đại học',
-            score: '4.5 / 10',
-          },
-          intermediate: {
-            version: 'Prompt Cải tiến',
-            prompt:
-              '"Hãy tạo 5 câu hỏi trắc nghiệm (4 lựa chọn A, B, C, D) và 2 câu hỏi tự luận về chủ đề Thâm hụt ngân sách và Nợ công trong Kinh tế học vĩ mô. Đính kèm đáp án ở cuối."',
-            aiOutput:
-              'Trắc nghiệm (trích minh họa):\nCâu 1: Thâm hụt ngân sách xảy ra khi nào?\nA. Thu > Chi   B. Chi > Thu   C. Thu = Chi   D. Xuất khẩu < Nhập khẩu\nCâu 2: Kênh tài trợ thâm hụt ngân sách phổ biến của Chính phủ là?\nA. Tăng thuế tiêu dùng ngay lập tức   B. Cắt giảm toàn bộ chi tiêu   C. Phát hành trái phiếu chính phủ   D. Đóng cửa thị trường vốn\n...\nTự luận:\n1. Phân biệt thâm hụt ngân sách và nợ công.\n2. Nêu nguyên nhân khiến nợ công gia tăng.\n\nĐáp án trắc nghiệm: 1-B, 2-C, 3-A, 4-D, 5-B.',
-            evaluation:
-              'Đã đa dạng dạng câu hỏi và có đáp án đối chiếu ở cuối, đáp ứng mức tự kiểm tra cơ bản nhưng chưa phân hóa bậc tư duy và thiếu lời giải thích cơ sở kinh tế.',
-            rating: 'Khá · Đạt mức tự kiểm tra cơ bản',
-            score: '7.5 / 10',
-          },
-          after: {
-            version: 'Prompt Nâng cao',
-            prompt:
-              '"Bạn là một giảng viên Kinh tế học vĩ mô tại Đại học. Hãy tạo 5 câu trắc nghiệm theo 5 cấp độ tư duy Bloom (Nhớ, Hiểu, Áp dụng, Phân tích, Đánh giá) về chủ đề Thâm hụt ngân sách và Nợ công.\nMẫu định dạng (Few-Shot):\nCâu 1 [Cấp độ: Nhớ]: [Nội dung]\nA. ... B. ... C. ... D. ...\nĐáp án đúng: [Ký tự] | Giải thích: [Trích dẫn nguyên lý kinh tế liên quan]\nYêu cầu: Phương án nhiễu có tính logic để thử thách người học."',
-            aiOutput:
-              'Câu 1 [Cấp độ: Nhớ]: Thâm hụt ngân sách cơ cấu là gì?\nA. Thâm hụt phát sinh khi sản lượng thực tế ở mức tiềm năng   B. Thâm hụt do suy thoái kinh tế ngắn hạn   C. Tổng nợ nước ngoài cộng dồn   D. Chênh lệch cán cân thương mại\nĐáp án đúng: A | Giải thích: Khác với thâm hụt chu kỳ (do suy thoái), thâm hụt cơ cấu phản ánh chính sách tài khóa dài hạn ngay cả khi nền kinh tế toàn dụng nhân công.\n\nCâu 2 [Cấp độ: Áp dụng]: Nếu Chính phủ tăng vay nợ nội địa để bù đắp thâm hụt trong điều kiện tiết kiệm tư nhân không đổi, hiện tượng nào dễ xảy ra?\nA. Lãi suất thực giảm, đầu tư tư nhân tăng   B. Lãi suất thực tăng, đầu tư tư nhân giảm   C. Cung tiền tự động tăng gấp đôi   D. Tỷ giá hối đoái cố định vĩnh viễn\nĐáp án đúng: B | Giải thích: Theo hiệu ứng lấn át (Crowding-out Effect), việc Chính phủ vay nhiều làm giảm cung vốn khả dụng, đẩy lãi suất lên và thu hẹp đầu tư tư nhân.\n\nCâu 3 [Cấp độ: Phân tích & Đánh giá]: Vì sao gánh nặng nợ công bằng nội tệ dài hạn lại phụ thuộc nhiều vào mối quan hệ giữa lãi suất thực (r) và tốc độ tăng trưởng GDP (g)?\nA. Khi r < g, tỷ lệ nợ/GDP có xu hướng tự thu hẹp nếu ngân sách cơ bản cân bằng   B. Khi r > g, nợ công sẽ tự động biến mất   C. Tăng trưởng GDP không ảnh hưởng tới khả năng trả nợ   D. Lãi suất chỉ tác động đến thuế nhập khẩu\nĐáp án đúng: A | Giải thích: Dựa trên phương trình động thái nợ công, nếu tăng trưởng kinh tế (g) vượt chi phí lãi vay (r), mẫu số GDP mở rộng nhanh hơn lãi vay tích lũy giúp duy trì bền vững tài khóa.',
-            evaluation:
-              'Tuân thủ chính xác 100% mẫu định dạng Few-Shot, phân hóa rõ từ cấp độ Nhớ đến Đánh giá theo thang Bloom, các phương án nhiễu có tính phân loại cao và mỗi đáp án đều kèm giải thích gắn nguyên lý kinh tế vĩ mô.',
-            rating: 'Xuất sắc · Chuẩn đề cương ôn thi chuyên sâu',
-            score: '10 / 10',
-          },
-        },
-      ],
-    },
-    originalFile: {
-      label: 'Bài tập 03 — Báo cáo Viết Prompt hiệu quả cho tác vụ học tập',
-      fileName: 'Bai03_VietPromptHieuQua.docx',
-      url: './baitap/Bai03_VietPromptHieuQua.docx',
-      format: 'DOCX',
-    },
-    evidence: [
-      {
-        src: './evidence/bai03/image2.png',
-        title: 'Thực nghiệm ChatGPT — Role Prompting (Tác vụ 01)',
-        caption: 'Ảnh chụp thực tế quá trình áp dụng vai trò Giáo sư Khoa học Môi trường để cấu trúc bản tóm tắt 8 phần mạch lạc.',
-      },
-      {
-        src: './evidence/bai03/image1.png',
-        title: 'Thực nghiệm ChatGPT — Giải thích khái niệm OOP (Tác vụ 02)',
-        caption: 'Ảnh chụp phản hồi thực tế khi thử nghiệm prompt giải thích Lập trình hướng đối tượng trên ChatGPT.',
-      },
-    ],
   },
 
   // ==========================================================================
@@ -1110,7 +1110,7 @@ export const reflectionData = {
       title: 'Thách thức lớn nhất & Cách vượt qua',
       subtitle: 'Cân bằng giữa tốc độ của AI và bản sắc tư duy cá nhân',
       points: [
-        'Thách thức: Khi mới tiếp cận AI tạo sinh ở Bài 03 và Bài 05, đầu ra của AI thường mượt mà nhưng chung chung, thiếu chiều sâu cảm thụ văn học và tiềm ẩn nguy cơ sai lệch nguồn trích dẫn.',
+        'Thách thức: Khi mới tiếp cận AI tạo sinh ở Bài 02 và Bài 05, đầu ra của AI thường mượt mà nhưng chung chung, thiếu chiều sâu cảm thụ văn học và tiềm ẩn nguy cơ sai lệch nguồn trích dẫn.',
         'Cách vượt qua: Áp dụng kỷ luật kiểm chứng 3 lớp (đối chiếu văn bản gốc – xác minh DOI – biên tập lại bằng văn phong cá nhân), kết hợp chia nhỏ câu lệnh theo chuỗi tư duy thay vì chấp nhận câu trả lời đầu tiên.',
         'Bài học cốt lõi: Tốc độ của công nghệ chỉ thực sự có giá trị khi đi cùng chiều sâu phản biện và dấu ấn cá nhân của người viết.',
       ],

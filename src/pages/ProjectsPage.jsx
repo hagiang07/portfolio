@@ -21,9 +21,9 @@ function renderInteractiveModule(project, onOpenLightbox) {
     case 'bai-01':
       return <Project01Module project={project} />
     case 'bai-02':
-      return <Project02Module project={project} />
-    case 'bai-03':
       return <Project03Module project={project} />
+    case 'bai-03':
+      return <Project02Module project={project} />
     case 'bai-04':
       return <Project04Module project={project} />
     case 'bai-05':
@@ -320,7 +320,7 @@ export default function ProjectsPage({
                 </h2>
               </div>
 
-              {selectedProject.id === 'bai-02' && selectedProject.deepAnalysis?.insights && (
+              {selectedProject.id === 'bai-03' && selectedProject.deepAnalysis?.insights && (
                 <div className="mb-6 grid gap-4 md:grid-cols-3">
                   {selectedProject.deepAnalysis.insights.map((ins, i) => (
                     <div
