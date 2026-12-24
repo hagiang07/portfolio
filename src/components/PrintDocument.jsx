@@ -298,7 +298,6 @@ export default function PrintDocument({ profile, projects, reflection }) {
             <div className="mt-3 grid grid-cols-2 gap-3">
               {p.evidence
                 .filter((e) => e.src)
-                .slice(0, 2)
                 .map((ev, idx) => (
                   <figure key={idx} className="print-avoid-break border border-[#E5DDD3] p-2">
                     <img

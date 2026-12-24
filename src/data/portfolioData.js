@@ -670,7 +670,7 @@ export const projects = [
     oneLineSummary:
       'Vận hành quy trình 07 ngày kết hợp Google Docs, Google Drive và Google Chat với phân quyền truy cập, bình luận giải quyết xung đột và kiểm soát lịch sử phiên bản.',
     competency: 'Giao tiếp & Hợp tác trong môi trường số',
-    tools: ['Google Docs', 'Google Drive', 'Google Chat', 'Quy trình 7 ngày'],
+    tools: ['Google Docs', 'Google Drive', 'Google Chat · Meet', 'Quy trình 7 ngày'],
     objective:
       'Ứng dụng đồng bộ 3 nhóm công cụ hợp tác trực tuyến trong 07 ngày để hoàn thiện dự án nhóm “Ảnh hưởng của giáo dục cảm xúc đến hành vi học đường của học sinh THPT”, đảm nhận vai trò phụ trách tìm kiếm tài liệu và viết nội dung cốt lõi.',
     processSteps: [
@@ -766,9 +766,24 @@ export const projects = [
     },
     evidence: [
       {
+        src: './evidence/bai04/docs.png',
+        title: 'Quá trình cộng tác trực tuyến trên Google Docs',
+        caption: 'Giao diện phân chia các thẻ trong tài liệu chung của nhóm: Nhiệm vụ, Các Prompt sử dụng, Kịch bản, Tác giả & tác phẩm và Nội dung phụ trách.',
+      },
+      {
+        src: './evidence/bai04/drive.png',
+        title: 'Hệ thống lưu trữ và phân loại thư mục trên Google Drive',
+        caption: 'Cấu trúc thư mục lưu trữ hình ảnh, nội dung khái niệm và tài liệu tham khảo nước ngoài đã chia sẻ quyền truy cập cho nhóm.',
+      },
+      {
+        src: './evidence/bai04/meet.png',
+        title: 'Trao đổi và họp nhóm trực tuyến qua Google Meet',
+        caption: 'Liên kết cuộc họp Google Meet và thư mục Drive ghim đầu nhóm VNU1001 QHS1_NHÓM 19 để thống nhất tiến độ và nội dung.',
+      },
+      {
         src: './evidence/bai04/image1.png',
         title: 'Xác thực tài khoản Google Workspace cá nhân',
-        caption: 'Tài khoản ngohagiang07@gmail.com được sử dụng đồng bộ xuyên suốt trên Google Docs, Google Drive và Google Chat trong 7 ngày thực hiện dự án.',
+        caption: 'Tài khoản ngohagiang07@gmail.com được sử dụng đồng bộ xuyên suốt trên Google Docs, Google Drive, Google Chat và Google Meet trong 7 ngày thực hiện dự án.',
       },
     ],
   },

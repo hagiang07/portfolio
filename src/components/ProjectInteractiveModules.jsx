@@ -798,16 +798,16 @@ export function Project04Module({ project }) {
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">
-        <div className="border border-[#E5DDD3] bg-[#2B2520] p-5 text-white">
+        <div className="min-w-0 border border-[#E5DDD3] bg-[#2B2520] p-5 text-white">
           <p className="font-mono text-[10px] tracking-widest text-[#D9BD8A] uppercase">
             Cấu trúc thư mục Google Drive
           </p>
-          <pre className="mt-3 overflow-x-auto font-mono text-xs leading-6 text-[#E5E7EB]">
+          <pre className="mt-3 max-w-full overflow-x-auto font-mono text-xs leading-6 text-[#E5E7EB]">
             {interactiveData.driveStructure.join('\n')}
           </pre>
         </div>
 
-        <div className="border border-[#E5DDD3] bg-white p-5">
+        <div className="min-w-0 border border-[#E5DDD3] bg-white p-5">
           <p className="font-mono text-[10px] font-semibold tracking-widest text-[#776250] uppercase">
             Khó khăn thực tế & Giải pháp tối ưu quy trình
           </p>
